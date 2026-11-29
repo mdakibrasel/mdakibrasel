@@ -1,61 +1,126 @@
-<div align="center">
-  <img src="profile-banner.svg" alt="Md Akib Rasel - Robotics and AI Systems" width="100%">
-</div>
-
-# Md Akib Rasel
-
-**MSc Electrical Engineering @ BME | Embedded AI & Smart Cities | LLM-Based Robotics | Autonomous & Intelligent Systems**
+<p align="center">
+  <img src="./profile-banner.svg" alt="A dark, futuristic robotics research interface with cyan and violet circuit details" width="100%">
+</p>
 
 <p align="center">
-  <a href="https://github.com/mdakibrasel/ORBIT_ROS">
-    <img src="https://img.shields.io/badge/Featured-ORBIT_ROS-0f172a?style=for-the-badge&logo=github&logoColor=67e8f9">
+  <img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="GitHub avatar of Md Akib Rasel" width="112">
+</p>
+
+<h1 align="center">MD AKIB RASEL</h1>
+
+<p align="center"><strong>Engineering Intelligent Systems for an Autonomous Future.</strong></p>
+
+<p align="center">
+  MSc Electrical Engineering student exploring the intersection of Embedded AI, Large Language Models, Robotics, and Smart City Technologies.
+</p>
+
+<p align="center">
+  Budapest, Hungary &nbsp;|&nbsp; Budapest University of Technology and Economics (BME)
+</p>
+
+<p align="center">
+  <a href="#about">ABOUT</a> &nbsp;|&nbsp;
+  <a href="#research-interests">RESEARCH</a> &nbsp;|&nbsp;
+  <a href="#technical-toolkit">TOOLKIT</a> &nbsp;|&nbsp;
+  <a href="#projects-and-research-tracks">PROJECTS</a> &nbsp;|&nbsp;
+  <a href="#github-activity">ACTIVITY</a>
+</p>
+
+---
+
+## About
+
+I am an MSc Electrical Engineering student at BME, Hungary, interested in building intelligent systems that connect language, perception, and action. My current research direction is applying LLM-based agents to robot control in simulation environments.
+
+I value measurable evidence, clear system boundaries, and safety checks that remain independent of generated plans. My public project work is simulation-focused; it does not claim validation on a physical robot.
+
+## Research interests
+
+- LLM-based robot control and natural-language interfaces
+- Embedded artificial intelligence
+- Autonomous robotics and decision-making
+- Intelligent agents and the Model Context Protocol (MCP)
+- Smart City applications and human-centric environments
+- Human-robot interaction and robotics simulation
+
+## Technical toolkit
+
+These are areas I use in project work or am actively exploring; the list is not a claim of expert-level proficiency.
+
+- **AI and intelligent systems:** Python (project use), MCP (project use), LLM agents, AI automation
+- **Robotics and simulation:** Webots (project use), NAO simulation, ROS (learning), autonomous systems
+- **Electrical and embedded engineering:** Electrical Engineering, embedded systems, electronics
+- **Development:** Git and GitHub, VS Code, PowerShell (project use), Linux (learning)
+
+## Projects and research tracks
+
+The public account currently has one standalone technical project. The other items below are research interests or components of that project, not separate repositories.
+
+### ORBIT ROS | Intelligent Robotics
+
+**A safety-gated NAO humanoid robotics system in Webots, operated through MCP.**
+
+ORBIT connects AI clients to a simulated robot through typed tools and deterministic validation. Its public implementation includes guarded navigation, task planning and monitoring, optional SQLite task memory, advisory agent coordination, reproducible experiment manifests, and evidence capture.
+
+- **Repository:** [mdakibrasel/ORBIT_ROS](https://github.com/mdakibrasel/ORBIT_ROS)
+- **Architecture:** [System diagram](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/assets/orbit_architecture.svg)
+- **Implementation scope:** [Implemented vs. proposed](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/IMPLEMENTED_VS_PROPOSED.md)
+- **MCP reference:** [Tool documentation](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/MCP_TOOLS.md)
+
+The project runs in Webots simulation. Its safeguards are not a safety certification for physical robots, and simulation results should not be read as physical-world validation.
+
+### LLM-Based Robot Control
+
+Current research direction explored through ORBIT ROS: connecting language-model clients to a simulated robot using MCP tools and bounded task execution. This is a focus within ORBIT, not a separate public repository.
+
+### AI Agent Experiments
+
+ORBIT includes planning, execution monitoring, optional memory, advisory specialist coordination, and experiment manifests. These capabilities live in the [ORBIT ROS repository](https://github.com/mdakibrasel/ORBIT_ROS); no separate agent-experiments repository is currently public.
+
+### Smart City Research
+
+An area of academic interest spanning intelligent automation and human-centric environments. There is no standalone Smart City project repository on this account yet.
+
+## EXPLORING THE NEXT FRONTIER
+
+- Intelligent robotic agents
+- Natural-language-driven robot control
+- Autonomous decision-making
+- Multimodal AI systems
+- Human-centric smart environments
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/mdakibrasel?tab=overview">
+    <img src="https://ghchart.rshah.org/22d3ee/mdakibrasel" alt="GitHub contribution activity for Md Akib Rasel; open the profile overview if this chart is unavailable" width="100%">
   </a>
-  <img src="https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Webots-R2025a-111827?style=for-the-badge">
-  <img src="https://img.shields.io/badge/MCP-Humanoid_Control-2563eb?style=for-the-badge">
 </p>
 
-## Featured Research System
-
 <p align="center">
-  <a href="https://github.com/mdakibrasel/ORBIT_ROS">
-    <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/docs/assets/orbit_architecture.svg" alt="ORBIT ROS architecture" width="90%">
+  <a href="https://github.com/mdakibrasel">
+    <img src="https://github-readme-stats.vercel.app/api?username=mdakibrasel&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=C7D2FE&amp;icon_color=818CF8" alt="GitHub statistics; open the profile if this card is unavailable" width="49%">
+  </a>
+  <a href="https://github.com/mdakibrasel">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdakibrasel&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=C7D2FE" alt="Most-used languages; open the profile if this card is unavailable" width="49%">
   </a>
 </p>
 
-### ORBIT ROS
-
-A safety-gated NAO humanoid robotics system for Webots and VS Code.
-
-- **83 MCP tools:** 39 robot tools and 44 session, planning, diagnostics, research, and evidence tools
-- Typed argument validation and deterministic safety guards
-- Closed-loop navigation, replanning, cleaning, memory, and task verification
-- Gemini, Groq, Cerebras, OpenRouter, and OpenAI client integration
-- Windows launcher, evidence capture, experiment manifests, and GitHub Actions
-
-**Repository:** [github.com/mdakibrasel/ORBIT_ROS](https://github.com/mdakibrasel/ORBIT_ROS)
-
-## Technical Focus
-
-| Domain | Technologies and methods |
-|---|---|
-| Robotics | NAO humanoid, Webots R2025a, navigation, camera, cleaning, recovery |
-| AI agents | MCP, MetaTool planning, PEL validation, closed-loop execution |
-| Safety | Typed schemas, no-go zones, stop latch, guard checks, audit logs |
-| LLM systems | Gemini, Groq, OpenAI-compatible APIs, voice, structured prompts |
-| Engineering | Python, SQLite, PowerShell, pytest, GitHub Actions, Windows |
-
-## Development Activity
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mdakibrasel&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdakibrasel&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="170">
+  <a href="https://github.com/mdakibrasel?tab=overview">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdakibrasel&amp;theme=github_dark" alt="GitHub contribution and activity summary; open the profile overview if this card is unavailable" width="100%">
+  </a>
 </p>
 
-## Research Values
+If a statistics image does not load, use the [GitHub profile overview](https://github.com/mdakibrasel?tab=overview) or [repository list](https://github.com/mdakibrasel?tab=repositories).
 
-- Prefer measured evidence over presentation-only claims.
-- Keep safety checks outside generated plans.
-- Separate live verification from software testing.
-- Preserve failed trials, because they improve reliability.
-- Build systems that remain understandable and reproducible.
+## Contact and collaboration
+
+- **LinkedIn:** Add a public profile URL here when ready.
+- **Email:** Add a preferred public contact address here when ready.
+- **Research interests:** LLM-based robot control, Embedded AI, autonomous robotics, and Smart Cities.
+- **GitHub:** [github.com/mdakibrasel](https://github.com/mdakibrasel)
+
+<p align="center">
+  <sub>Research-led engineering at the intersection of intelligence, robotics, and autonomy.</sub>
+</p>
