@@ -30,9 +30,9 @@
 
 ## About
 
-I am an MSc Electrical Engineering student at BME, Hungary, interested in building intelligent systems that connect language, perception, and action. My current research direction is applying LLM-based agents to robot control in simulation environments.
+I am an MSc Electrical Engineering student at the Budapest University of Technology and Economics (BME) in Budapest, Hungary. My interests span Embedded AI, Large Language Models (LLMs), humanoid robotics, autonomous systems, robotics simulation, and Smart Cities. My current research direction is applying LLM-based intelligent agents to robot control in simulation environments.
 
-I value measurable evidence, clear system boundaries, and safety checks that remain independent of generated plans. My public project work is simulation-focused; it does not claim validation on a physical robot.
+My public project, ORBIT ROS, explores language-model clients and MCP-based task control of a simulated NAO humanoid in Webots. I value measurable evidence, clear system boundaries, and deterministic validation; this simulation work has not been validated on physical robots.
 
 ## Research interests
 
