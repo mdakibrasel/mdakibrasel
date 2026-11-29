@@ -1,122 +1,127 @@
 <p align="center">
-  <img src="./profile-banner-v3.svg" alt="A restrained navy engineering-lab schematic for AI and robotics research" width="100%">
+  <img src="./profile-banner-v3.svg" alt="Neural Engineering Lab: LLM agent connected to MCP tools and a simulated robot" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="GitHub avatar of Md Akib Rasel" width="112">
+  <img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="Md Akib Rasel" width="112" />
 </p>
 
-<p align="center"><strong>MD AKIB RASEL · NEURAL ENGINEERING LAB</strong></p>
+<h1 align="center">MD AKIB RASEL</h1>
 
-<h1 align="center">BUILDING INTELLIGENT SYSTEMS.</h1>
-
-<p align="center">
-  Exploring the intersection of AI, Robotics &amp; Embedded Intelligence.
-</p>
+<p align="center"><strong>Building Intelligent Systems for an Autonomous Future.</strong></p>
 
 <p align="center">
-  Budapest, Hungary &nbsp;|&nbsp; Budapest University of Technology and Economics (BME)
+  MSc Electrical Engineering student at the Budapest University of Technology and Economics (BME)
+  <br>
+  Embedded AI · LLM-Based Robotics · Autonomous Systems · Smart Cities
 </p>
 
 <p align="center">
-  <a href="#about">ABOUT</a> &nbsp;|&nbsp;
-  <a href="#research-interests">RESEARCH</a> &nbsp;|&nbsp;
-  <a href="#technical-toolkit">TOOLKIT</a> &nbsp;|&nbsp;
-  <a href="#featured-research-system">PROJECTS</a> &nbsp;|&nbsp;
-  <a href="#github-activity">ACTIVITY</a> &nbsp;|&nbsp;
-  <a href="https://mdakibrasel.github.io/mdakibrasel/">WEBSITE</a>
+  <a href="https://github.com/mdakibrasel/ORBIT_ROS">ORBIT ROS</a> &nbsp;·&nbsp;
+  <a href="https://mdakibrasel.github.io/mdakibrasel/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mdakibrasel/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:mdakibrasel@gmail.com">Email</a>
 </p>
 
 ---
 
-## Featured research system
+## 01 / About
 
-### ORBIT ROS
+I am an Electrical Engineering MSc student at BME in Budapest, Hungary, interested in the intersection of **artificial intelligence, robotics, and embedded systems**.
 
-**LLM-based control of a simulated NAO humanoid using Webots and MCP.**
+My current research direction explores how Large Language Model (LLM) agents can interpret natural-language goals, use structured tools, and control robots in simulation. I am particularly interested in reliable agent behaviour, bounded actions, feedback-driven execution, and measurable evaluation.
 
-ORBIT connects AI clients to a simulated robot through typed tools and deterministic validation. The project includes guarded navigation, task planning and monitoring, optional SQLite task memory, advisory agent coordination, reproducible experiment manifests, and evidence capture.
+## 02 / Featured research — ORBIT ROS
 
-- **Repository:** [mdakibrasel/ORBIT_ROS](https://github.com/mdakibrasel/ORBIT_ROS)
-- **Architecture:** [System diagram](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/assets/orbit_architecture.svg)
-- **Implementation scope:** [Implemented vs. proposed](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/IMPLEMENTED_VS_PROPOSED.md)
-- **MCP reference:** [Tool documentation](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/MCP_TOOLS.md)
+### LLM-based control of a simulated NAO humanoid
 
-The project runs in Webots simulation. Its safeguards are not a safety certification for physical robots, and simulation results should not be read as physical-world validation.
+[**ORBIT ROS**](https://github.com/mdakibrasel/ORBIT_ROS) is my main public robotics project. It connects AI clients to a simulated NAO humanoid in Webots through the Model Context Protocol (MCP).
 
-## About
+<p align="center">
+  <a href="https://github.com/mdakibrasel/ORBIT_ROS">
+    <img src="https://raw.githubusercontent.com/mdakibrasel/ORBIT_ROS/main/docs/assets/orbit_architecture.svg" alt="ORBIT ROS system architecture" width="100%">
+  </a>
+</p>
 
-I am an MSc Electrical Engineering student at the Budapest University of Technology and Economics (BME) in Budapest, Hungary. My interests span Embedded AI, Large Language Models (LLMs), humanoid robotics, autonomous systems, robotics simulation, and Smart Cities. My current research direction is applying LLM-based intelligent agents to robot control in simulation environments.
+**Areas implemented in the project**
+- Structured robot tools and deterministic input validation
+- Guarded navigation and bounded task execution
+- Task planning, execution monitoring, and feedback
+- Optional SQLite task memory and experiment manifests
+- Evidence capture to support reproducible evaluation
 
-My public project, ORBIT ROS, explores language-model clients and MCP-based task control of a simulated NAO humanoid in Webots. I value measurable evidence, clear system boundaries, and deterministic validation; this simulation work has not been validated on physical robots.
+**Explore the project**
+- [Source code and setup](https://github.com/mdakibrasel/ORBIT_ROS)
+- [System architecture](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/assets/orbit_architecture.svg)
+- [Implemented vs. proposed scope](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/IMPLEMENTED_VS_PROPOSED.md)
+- [MCP tool reference](https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/MCP_TOOLS.md)
 
-## Research interests
+<sub>Research boundary: ORBIT ROS is a simulation project using Webots. It has not been validated on a physical robot and is not a safety certification.</sub>
 
-- LLM-based robot control and natural-language interfaces
-- Embedded artificial intelligence
-- Autonomous robotics and decision-making
-- Intelligent agents and the Model Context Protocol (MCP)
-- Smart City applications and human-centric environments
-- Human-robot interaction and robotics simulation
+## 03 / Research interests
 
-## Technical toolkit
+| Area | Current interests |
+|---|---|
+| **LLM-based robotics** | Natural-language robot control, agent planning, tool use |
+| **Reliable AI agents** | Validation, feedback loops, memory, bounded execution |
+| **Embedded AI** | AI at the intersection of electronics and embedded systems |
+| **Autonomous systems** | Robot navigation, simulation, decision-making |
+| **Smart Cities** | Intelligent automation and human-centred environments |
 
-These are areas I use in project work or am actively exploring; the list is not a claim of expert-level proficiency.
+## 04 / Technical toolkit
 
-- **AI and intelligent systems:** Python (project use), MCP (project use), LLM agents, AI automation
-- **Robotics and simulation:** Webots (project use), NAO simulation, ROS (learning), autonomous systems
-- **Electrical and embedded engineering:** Electrical Engineering, embedded systems, electronics
-- **Development:** Git and GitHub, VS Code, PowerShell (project use), Linux (learning)
+*An honest snapshot of tools used in project work and areas currently being explored.*
 
-## Research tracks
+<p>
+  <strong>Project work</strong><br>
+  <img src="https://img.shields.io/badge/Python-Project%20use-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python, project use">
+  <img src="https://img.shields.io/badge/Webots-Project%20use-00A6A6?style=flat-square" alt="Webots, project use">
+  <img src="https://img.shields.io/badge/MCP-Project%20use-5965E0?style=flat-square" alt="MCP, project use">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Workflow-181717?style=flat-square&logo=github&logoColor=white" alt="Git and GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-Development-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+</p>
 
-Current research direction explored through ORBIT ROS: connecting language-model clients to a simulated robot using MCP tools and bounded task execution. This is a focus within ORBIT, not a separate public repository.
+<p>
+  <strong>Currently exploring</strong><br>
+  <img src="https://img.shields.io/badge/LLM%20Agents-Research-8B5CF6?style=flat-square" alt="LLM agents">
+  <img src="https://img.shields.io/badge/ROS-Learning-22314E?style=flat-square" alt="ROS, learning">
+  <img src="https://img.shields.io/badge/Embedded%20Systems-Study-0F766E?style=flat-square" alt="Embedded systems">
+  <img src="https://img.shields.io/badge/Linux-Learning-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux, learning">
+  <img src="https://img.shields.io/badge/AI%20Automation-Exploring-7C3AED?style=flat-square" alt="AI automation">
+</p>
 
-### AI Agent Experiments
+## 05 / What I am exploring next
 
-ORBIT includes planning, execution monitoring, optional memory, advisory specialist coordination, and experiment manifests. These capabilities live in the [ORBIT ROS repository](https://github.com/mdakibrasel/ORBIT_ROS); no separate agent-experiments repository is currently public.
+- More reliable LLM-agent planning and execution
+- Closed-loop robot control with state and feedback
+- Multimodal perception for simulated robotics
+- Reproducible benchmarks for language-driven robot tasks
+- Human-centred intelligent environments and Smart City applications
 
-### Smart City Research
-
-An area of academic interest spanning intelligent automation and human-centric environments. There is no standalone Smart City project repository on this account yet.
-
-## EXPLORING THE NEXT FRONTIER
-
-- Intelligent robotic agents
-- Natural-language-driven robot control
-- Autonomous decision-making
-- Multimodal AI systems
-- Human-centric smart environments
-
-## GitHub activity
+## 06 / GitHub activity
 
 <p align="center">
   <a href="https://github.com/mdakibrasel?tab=overview">
-    <img src="https://ghchart.rshah.org/22d3ee/mdakibrasel" alt="GitHub contribution activity for Md Akib Rasel; open the profile overview if this chart is unavailable" width="100%">
+    <img src="https://ghchart.rshah.org/22d3ee/mdakibrasel" alt="GitHub contribution graph for Md Akib Rasel" width="100%">
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/mdakibrasel">
-    <img src="https://github-readme-stats.vercel.app/api?username=mdakibrasel&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=C7D2FE&amp;icon_color=818CF8" alt="GitHub statistics; open the profile if this card is unavailable" width="49%">
+    <img src="https://github-readme-stats.vercel.app/api?username=mdakibrasel&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C7D2FE&icon_color=818CF8" alt="GitHub statistics" width="49%">
   </a>
   <a href="https://github.com/mdakibrasel">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdakibrasel&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=C7D2FE" alt="Most-used languages; open the profile if this card is unavailable" width="49%">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdakibrasel&layout=compact&langs_count=6&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C7D2FE" alt="Most-used programming languages" width="49%">
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/mdakibrasel?tab=overview">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdakibrasel&amp;theme=github_dark" alt="GitHub contribution and activity summary; open the profile overview if this card is unavailable" width="100%">
-  </a>
-</p>
+If a third-party statistics card is unavailable, visit the native [GitHub profile overview](https://github.com/mdakibrasel?tab=overview).
 
-If a statistics image does not load, use the [GitHub profile overview](https://github.com/mdakibrasel?tab=overview) or [repository list](https://github.com/mdakibrasel?tab=repositories).
+## 07 / Connect
 
-## Contact and collaboration
-
-- **LinkedIn:** [linkedin.com/in/mdakibrasel](https://www.linkedin.com/in/mdakibrasel/)
 - **Email:** [mdakibrasel@gmail.com](mailto:mdakibrasel@gmail.com)
+- **LinkedIn:** [linkedin.com/in/mdakibrasel](https://www.linkedin.com/in/mdakibrasel/)
+- **Portfolio:** [mdakibrasel.github.io/mdakibrasel](https://mdakibrasel.github.io/mdakibrasel/)
 - **GitHub:** [github.com/mdakibrasel](https://github.com/mdakibrasel)
 
 <p align="center">
