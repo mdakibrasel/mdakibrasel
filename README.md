@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdakibrasel/ORBIT_ROS">ORBIT ROS</a> &nbsp;·&nbsp;
-  <a href="https://mdakibrasel.github.io/mdakibrasel/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mdakibrasel/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/mdakibrasel/ORBIT_ROS">ORBIT ROS</a> &amp;nbsp;·&amp;nbsp;
+  <a href="https://mdakibrasel.github.io/mdakibrasel/">Portfolio</a> &amp;nbsp;·&amp;nbsp;
+  <a href="https://www.linkedin.com/in/mdakibrasel/">LinkedIn</a> &amp;nbsp;·&amp;nbsp;
   <a href="mailto:mdakibrasel@gmail.com">Email</a>
 </p>
 
@@ -74,11 +74,11 @@ My current research direction explores how Large Language Model (LLM) agents can
 
 <p>
   <strong>Project work</strong><br>
-  <img src="https://img.shields.io/badge/Python-Project%20use-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python, project use">
+  <img src="https://img.shields.io/badge/Python-Project%20use-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python, project use">
   <img src="https://img.shields.io/badge/Webots-Project%20use-00A6A6?style=flat-square" alt="Webots, project use">
   <img src="https://img.shields.io/badge/MCP-Project%20use-5965E0?style=flat-square" alt="MCP, project use">
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Workflow-181717?style=flat-square&logo=github&logoColor=white" alt="Git and GitHub">
-  <img src="https://img.shields.io/badge/VS%20Code-Development-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Workflow-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Git and GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-Development-007ACC?style=flat-square&amp;logo=visualstudiocode&amp;logoColor=white" alt="Visual Studio Code">
 </p>
 
 <p>
@@ -86,7 +86,7 @@ My current research direction explores how Large Language Model (LLM) agents can
   <img src="https://img.shields.io/badge/LLM%20Agents-Research-8B5CF6?style=flat-square" alt="LLM agents">
   <img src="https://img.shields.io/badge/ROS-Learning-22314E?style=flat-square" alt="ROS, learning">
   <img src="https://img.shields.io/badge/Embedded%20Systems-Study-0F766E?style=flat-square" alt="Embedded systems">
-  <img src="https://img.shields.io/badge/Linux-Learning-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux, learning">
+  <img src="https://img.shields.io/badge/Linux-Learning-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux, learning">
   <img src="https://img.shields.io/badge/AI%20Automation-Exploring-7C3AED?style=flat-square" alt="AI automation">
 </p>
 
@@ -108,10 +108,10 @@ My current research direction explores how Large Language Model (LLM) agents can
 
 <p align="center">
   <a href="https://github.com/mdakibrasel">
-    <img src="https://github-readme-stats.vercel.app/api?username=mdakibrasel&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C7D2FE&icon_color=818CF8" alt="GitHub statistics" width="49%">
+    <img src="https://github-readme-stats.vercel.app/api?username=mdakibrasel&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=C7D2FE&amp;icon_color=818CF8" alt="GitHub statistics" width="49%">
   </a>
   <a href="https://github.com/mdakibrasel">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdakibrasel&layout=compact&langs_count=6&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C7D2FE" alt="Most-used programming languages" width="49%">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdakibrasel&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=C7D2FE" alt="Most-used programming languages" width="49%">
   </a>
 </p>
 
