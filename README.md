@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner-v2.svg" alt="A restrained navy engineering-lab schematic for AI and robotics research" width="100%">
+  <img src="./profile-banner-v3.svg" alt="A restrained navy engineering-lab schematic for AI and robotics research" width="100%">
 </p>
 
 <p align="center">
