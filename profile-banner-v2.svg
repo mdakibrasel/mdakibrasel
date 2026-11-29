@@ -1,59 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Intelligent systems research by Md Akib Rasel</title>
-  <desc id="desc">A premium dark navy engineering interface with cyan and violet circuitry, orbital rings, and an abstract robotic core.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Neural Engineering Lab | Md Akib Rasel</title>
+  <desc id="desc">A restrained engineering-lab schematic showing a language model connected to a simulated robot through validated tools.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050816"/>
-      <stop offset="0.58" stop-color="#0b1530"/>
-      <stop offset="1" stop-color="#11112b"/>
+      <stop offset="0" stop-color="#07101d"/>
+      <stop offset="1" stop-color="#0d1930"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.55" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-    <radialGradient id="core" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#67e8f9" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#93c5fd" stroke-opacity=".08" stroke-width="1"/>
-      <circle cx="1" cy="1" r="1" fill="#67e8f9" fill-opacity=".18"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7890ad" stroke-opacity=".09"/>
     </pattern>
   </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <path d="M0 256H1200" stroke="#6b7f9d" stroke-opacity=".22"/>
+  <text x="58" y="62" fill="#67e8f9" font-family="Consolas,monospace" font-size="13" letter-spacing="3">NEURAL ENGINEERING LAB  /  BME</text>
+  <text x="56" y="132" fill="#f1f5f9" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" letter-spacing=".5">BUILDING INTELLIGENT SYSTEMS.</text>
+  <text x="59" y="174" fill="#b9c8da" font-family="Segoe UI,Arial,sans-serif" font-size="19">AI  /  Robotics  /  Embedded Intelligence</text>
+  <text x="59" y="226" fill="#93a6bc" font-family="Consolas,monospace" font-size="12" letter-spacing="1.5">LLM-BASED ROBOT CONTROL IN WEBOTS SIMULATION</text>
 
-  <rect width="1200" height="340" rx="24" fill="url(#background)"/>
-  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
-  <path d="M0 278H420L454 244H640" fill="none" stroke="url(#accent)" stroke-opacity=".35" stroke-width="1.5"/>
-  <path d="M0 292H370L399 263H520" fill="none" stroke="#38bdf8" stroke-opacity=".18" stroke-width="1"/>
-  <path d="M722 0V52L756 86H821M1200 72H1118L1082 108" fill="none" stroke="#60a5fa" stroke-opacity=".2" stroke-width="1.5"/>
-
-  <text x="66" y="77" fill="#67e8f9" font-family="Consolas,monospace" font-size="14" letter-spacing="4">BME / ELECTRICAL ENGINEERING / RESEARCH</text>
-  <text x="62" y="145" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="43" font-weight="700" letter-spacing="1">INTELLIGENT SYSTEMS</text>
-  <text x="66" y="190" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="20">Engineering an autonomous future through AI and robotics.</text>
-  <rect x="66" y="217" width="430" height="3" rx="2" fill="url(#accent)"/>
-  <text x="66" y="250" fill="#94a3b8" font-family="Consolas,monospace" font-size="13" letter-spacing="2">EMBEDDED AI  /  LLM AGENTS  /  ROBOTICS  /  SMART CITIES</text>
-
-  <circle cx="958" cy="170" r="151" fill="url(#core)"/>
-  <g fill="none" stroke="#67e8f9" stroke-opacity=".24" stroke-width="1.4">
-    <ellipse cx="958" cy="170" rx="190" ry="76" transform="rotate(-22 958 170)"/>
-    <ellipse cx="958" cy="170" rx="166" ry="104" transform="rotate(32 958 170)"/>
-    <ellipse cx="958" cy="170" rx="126" ry="126"/>
-    <path d="M790 170H861M1056 170H1134M958 42V77M958 263V300"/>
+  <g fill="#0b1728" stroke="#45627e" stroke-width="1.2">
+    <rect x="755" y="88" width="112" height="54" rx="6"/>
+    <rect x="904" y="88" width="112" height="54" rx="6"/>
+    <rect x="1053" y="88" width="112" height="54" rx="6"/>
   </g>
-  <g fill="none" stroke="#818cf8" stroke-opacity=".32" stroke-width="1">
-    <path d="M1082 94h46l18 18v30M854 239h-40l-17-17v-34M1040 274h33l18-18v-24"/>
-    <path d="M1128 112h22M800 205h22M1070 274v20"/>
+  <g fill="#dbe7f3" font-family="Consolas,monospace" font-size="13" text-anchor="middle">
+    <text x="811" y="120">LLM AGENT</text>
+    <text x="960" y="120">MCP TOOLS</text>
+    <text x="1109" y="120">WEBOTS</text>
   </g>
-
-  <rect x="914" y="116" width="88" height="108" rx="20" fill="#0b1733" stroke="url(#accent)" stroke-width="2"/>
-  <path d="M937 108v-12l21-18 21 18v12" fill="none" stroke="#67e8f9" stroke-opacity=".72" stroke-width="2"/>
-  <circle cx="941" cy="162" r="7" fill="#67e8f9"/>
-  <circle cx="975" cy="162" r="7" fill="#a78bfa"/>
-  <path d="M940 193h36M947 205h22" fill="none" stroke="#93c5fd" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="958" cy="170" r="4" fill="#f8fafc"/>
-  <circle cx="1115" cy="119" r="4" fill="#a78bfa"/>
-  <circle cx="816" cy="223" r="4" fill="#67e8f9"/>
-  <circle cx="1070" cy="274" r="3" fill="#67e8f9"/>
-  <circle cx="958" cy="43" r="3" fill="#a78bfa"/>
+  <g fill="none" stroke="#67e8f9" stroke-width="1.5">
+    <path d="M867 115h37M1016 115h37"/>
+    <path d="m896 110 8 5-8 5M1045 110l8 5-8 5"/>
+  </g>
+  <g fill="#a78bfa">
+    <circle cx="811" cy="185" r="3"/>
+    <circle cx="960" cy="185" r="3"/>
+    <circle cx="1109" cy="185" r="3"/>
+  </g>
+  <path d="M811 142v43h298v-43" fill="none" stroke="#a78bfa" stroke-opacity=".45" stroke-dasharray="4 5"/>
+  <text x="960" y="216" fill="#aebed0" font-family="Consolas,monospace" font-size="11" text-anchor="middle">PLAN  /  VALIDATE  /  OBSERVE</text>
 </svg>
