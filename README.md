@@ -23,7 +23,8 @@
   <a href="#research-interests">RESEARCH</a> &nbsp;|&nbsp;
   <a href="#technical-toolkit">TOOLKIT</a> &nbsp;|&nbsp;
   <a href="#projects-and-research-tracks">PROJECTS</a> &nbsp;|&nbsp;
-  <a href="#github-activity">ACTIVITY</a>
+  <a href="#github-activity">ACTIVITY</a> &nbsp;|&nbsp;
+  <a href="https://mdakibrasel.github.io/">WEBSITE</a>
 </p>
 
 ---
@@ -118,6 +119,7 @@ If a statistics image does not load, use the [GitHub profile overview](https://g
 
 - **LinkedIn:** [linkedin.com/in/mdakibrasel](https://www.linkedin.com/in/mdakibrasel/)
 - **Email:** [mdakibrasel@gmail.com](mailto:mdakibrasel@gmail.com)
+- **Portfolio:** [mdakibrasel.github.io](https://mdakibrasel.github.io/)
 - **Research interests:** LLM-based robot control, Embedded AI, autonomous robotics, and Smart Cities.
 - **GitHub:** [github.com/mdakibrasel](https://github.com/mdakibrasel)
 
