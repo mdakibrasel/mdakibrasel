@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="A dark, futuristic robotics research interface with cyan and violet circuit details" width="100%">
+  <img src="./profile-banner-v2.svg" alt="A dark, futuristic robotics research interface with cyan and violet circuit details" width="100%">
 </p>
 
 <p align="center">
