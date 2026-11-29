@@ -4,7 +4,7 @@
 
 # Md Akib Rasel
 
-**Electrical Engineering MSc at BME, specializing in Embedded AI and Smart Cities, with project interests in embodied AI, humanoid robotics, and safety-gated intelligent systems.**
+**MSc Electrical Engineering @ BME | Embedded AI & Smart Cities | LLM-Based Robotics | Autonomous & Intelligent Systems**
 
 <p align="center">
   <a href="https://github.com/mdakibrasel/ORBIT_ROS">
