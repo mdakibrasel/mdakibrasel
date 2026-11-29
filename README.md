@@ -116,7 +116,7 @@ If a statistics image does not load, use the [GitHub profile overview](https://g
 
 ## Contact and collaboration
 
-- **LinkedIn:** Add a public profile URL here when ready.
+- **LinkedIn:** [linkedin.com/in/mdakibrasel](https://www.linkedin.com/in/mdakibrasel/)
 - **Email:** [mdakibrasel@gmail.com](mailto:mdakibrasel@gmail.com)
 - **Research interests:** LLM-based robot control, Embedded AI, autonomous robotics, and Smart Cities.
 - **GitHub:** [github.com/mdakibrasel](https://github.com/mdakibrasel)
