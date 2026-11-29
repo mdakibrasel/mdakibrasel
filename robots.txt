@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mdakibrasel.github.io/sitemap.xml
+Sitemap: https://mdakibrasel.github.io/mdakibrasel/sitemap.xml
