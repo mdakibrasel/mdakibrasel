@@ -4,7 +4,7 @@
 
 # Md Akib Rasel
 
-**Robotics researcher and software developer focused on embodied AI, humanoid simulation, safety-gated control, and MCP-integrated systems.**
+**Electrical Engineering MSc at BME, specializing in Embedded AI and Smart Cities, with project interests in embodied AI, humanoid robotics, and safety-gated intelligent systems.**
 
 <p align="center">
   <a href="https://github.com/mdakibrasel/ORBIT_ROS">
