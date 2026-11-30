@@ -28,4 +28,4 @@ Disallow: /
 User-agent: ClaudeBot
 Disallow: /
 
-Sitemap: https://mdakibrasel.github.io/mdakibrasel/sitemap.xml
+Sitemap: https://mdakibrasel.github.io/home/sitemap.xml

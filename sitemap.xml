@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/about.html</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/projects.html</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/research.html</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/roadmap.html</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/toolkit.html</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/contact.html</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/orbit-ros.html</loc></url>
-  <url><loc>https://mdakibrasel.github.io/mdakibrasel/cv.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/about.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/projects.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/research.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/roadmap.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/toolkit.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/contact.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/orbit-ros.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/home/cv.html</loc></url>
 </urlset>
