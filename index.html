@@ -127,29 +127,7 @@
     .portrait-trigger .portrait-frame { transition: transform .28s ease, box-shadow .28s ease; }
     .portrait-trigger:hover .portrait-frame { transform: translateY(-5px) scale(1.025); box-shadow: 0 28px 90px rgba(0,0,0,.4), 0 0 34px rgba(121,227,202,.15); }
     .portrait-trigger:focus-visible { outline: 2px solid var(--mint); outline-offset: 9px; }
-    .spade-reveal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 28px; background: radial-gradient(ellipse at center,rgba(35,28,13,.52),rgba(3,6,13,.97) 65%); opacity: 0; visibility: hidden; pointer-events: none; perspective: 1500px; transition: opacity .35s ease, visibility .35s ease; backdrop-filter: blur(14px); }
-    .spade-reveal.open { opacity: 1; visibility: visible; pointer-events: auto; }
-    .card-stage { width: min(360px,76vw); aspect-ratio: 360 / 495; perspective: 1600px; filter: drop-shadow(0 35px 65px rgba(0,0,0,.62)); }
-    .playing-card { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; -webkit-transform-style: preserve-3d; transform: rotateY(0deg); opacity: 0; border-radius: 18px; will-change: transform,opacity; }
-    .spade-reveal.open .playing-card { animation: ace-card-enter .55s cubic-bezier(.2,.8,.2,1) forwards; }
-    .playing-card.is-revealed { transform: rotateY(180deg); transition: transform 1.25s cubic-bezier(.18,.78,.22,1); }
-    .card-face { position: absolute; inset: 0; overflow: hidden; border-radius: 18px; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-    .card-back { display: grid; place-items: center; border: 2px solid #d6ad5c; background: radial-gradient(circle at 50% 42%,#292014,#100e0b 68%); box-shadow: inset 0 0 0 8px #090a0b,inset 0 0 0 10px #b68a3c,inset 0 0 38px rgba(214,173,92,.16); }
-    .card-back::before { content: "♠"; color: #e2bd70; font: 190px Georgia,serif; text-shadow: 0 0 28px rgba(214,173,92,.35); }
-    .card-back::after { content: "A K I B   R A S E L"; position:absolute; bottom:27px; color:rgba(226,189,112,.72); font:9px "DM Mono",monospace; letter-spacing:.22em; }
-    .card-front { transform: rotateY(180deg); border: 1px solid rgba(255,224,151,.75); background: #080909; }
-    .card-front img { display: block; width: 100%; height: 100%; object-fit: contain; }
-    .spade-reveal.asset-error .card-front::after { content:"ACE OF SPADES"; position:absolute; inset:auto 0 18px; text-align:center; color:#e2bd70; font:700 12px Manrope,sans-serif; letter-spacing:.2em; }
-    @keyframes ace-card-enter { from { transform:translateY(28px) scale(.9) rotateZ(-4deg); opacity:0; } to { transform:translateY(0) scale(1) rotateZ(0); opacity:1; } }
-
-    .spade-close { position: absolute; top: 22px; right: 26px; width: 46px; height: 46px; border: 1px solid rgba(255,220,150,.4); border-radius: 50%; color: #f7e5bf; background: rgba(18,16,12,.72); font: 24px/1 "DM Sans",sans-serif; cursor: pointer; transition: background .2s ease,transform .2s ease; }
-    .spade-close:hover { transform: rotate(90deg); background: rgba(198,155,76,.2); }
-    @media (max-width: 600px) { .card-stage { width: min(310px,76vw); } .spade-close { top: 14px; right: 14px; } }
-    @media (prefers-reduced-motion: reduce) {
-      .spade-reveal { transition: none; }
-      .spade-reveal.open .playing-card { animation: none; transform: rotateY(180deg); opacity: 1; }
-    }
-    /* Clear typographic hierarchy: strong labels, restrained supporting text. */
+        /* Clear typographic hierarchy: strong labels, restrained supporting text. */
     .section-kicker, .project-type, .micro-label { font-weight: 700; letter-spacing: .11em; }
     .project-index, .focus-number { font-weight: 600; letter-spacing: .08em; }
     .education-item strong, .project-card h3, .focus-card h3, .roadmap-card h3, .toolkit h3 { font-weight: 800; }
@@ -434,9 +412,7 @@
           </div>
           <div class="hero-visual" aria-label="Profile portrait with abstract orbital graphic">
             <div class="visual-orbit" aria-hidden="true"><span class="visual-dot one"></span><span class="visual-dot two"></span></div>
-            <button class="portrait-trigger" id="portrait-trigger" type="button" aria-label="Reveal the Ace of Spades image">
-              <span class="portrait-frame"><img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="Portrait of Md Akib Rasel"></span>
-            </button>
+            <div class="portrait-trigger"><span class="portrait-frame"><img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="Portrait of Md Akib Rasel"></span></div>
           </div>
         </div>
         <div class="hero-bottom"><span><b>01</b> Electrical Engineering · BME VIK</span><span><b>02</b> LLM robotics · Webots</span><span><b>03</b> IoT concepts · Smart cities</span></div>
@@ -560,15 +536,6 @@
     </section>
   </main>
 
-  <div class="spade-reveal" id="spade-reveal" role="dialog" aria-modal="true" aria-label="Ace of Spades card reveal" aria-hidden="true">
-    <button class="spade-close" id="spade-close" type="button" aria-label="Close card reveal">×</button>
-    <div class="card-stage">
-      <div class="playing-card">
-        <div class="card-face card-back" aria-hidden="true"></div>
-        <div class="card-face card-front"><img src="assets/ace-of-spades-v2.svg" alt="Original ornate black and gold Ace of Spades playing card"></div>
-      </div>
-    </div>
-  </div>
   <footer><div class="container footer-inner"><span>© Md Akib Rasel · MSc Electrical Engineering · BME VIK · Budapest</span><a class="back-top" href="#top">Back to top ↑</a></div></footer>
   <script>
     const themeToggle = document.getElementById("theme-toggle");
@@ -585,50 +552,6 @@
       themeToggle.setAttribute("aria-label", `Switch to ${nextLabel.toLowerCase()} theme`);
     });
 
-    // Accessible Ace of Spades reveal: portrait -> card back -> dramatic flip -> Ace.
-    const portraitTrigger = document.getElementById("portrait-trigger");
-    const spadeReveal = document.getElementById("spade-reveal");
-    const spadeClose = document.getElementById("spade-close");
-    const playingCard = spadeReveal?.querySelector(".playing-card");
-    const aceArtwork = spadeReveal?.querySelector(".card-front img");
-    let previousFocus = null;
-
-    function openSpadeReveal() {
-      if (!spadeReveal || !playingCard) return;
-      previousFocus = document.activeElement;
-      spadeReveal.classList.remove("open");
-      playingCard.classList.remove("is-revealed");
-      spadeReveal.setAttribute("aria-hidden", "false");
-      document.body.style.overflow = "hidden";
-      // Restart the animation reliably, including when the card is opened repeatedly.
-      void playingCard.offsetWidth;
-      spadeReveal.classList.add("open");
-      playingCard.addEventListener("animationend", () => playingCard.classList.add("is-revealed"), { once: true });
-      if (spadeClose) spadeClose.focus();
-      if (aceArtwork && !aceArtwork.complete) {
-        aceArtwork.addEventListener("error", () => {
-          spadeReveal.classList.add("asset-error");
-        }, { once: true });
-      }
-    }
-
-    function closeSpadeReveal() {
-      if (!spadeReveal) return;
-      spadeReveal.classList.remove("open", "asset-error");
-      if (playingCard) playingCard.classList.remove("is-revealed");
-      spadeReveal.setAttribute("aria-hidden", "true");
-      document.body.style.overflow = "";
-      (previousFocus || portraitTrigger)?.focus();
-    }
-
-    portraitTrigger?.addEventListener("click", openSpadeReveal);
-    spadeClose?.addEventListener("click", closeSpadeReveal);
-    spadeReveal?.addEventListener("click", (event) => {
-      if (event.target === spadeReveal) closeSpadeReveal();
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && spadeReveal?.classList.contains("open")) closeSpadeReveal();
-    });
     const menuToggle = document.getElementById("menu-toggle");
     const primaryNav = document.getElementById("primary-nav");
     menuToggle.addEventListener("click", () => {
