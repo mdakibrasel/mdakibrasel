@@ -90,6 +90,41 @@ My current research direction explores how Large Language Model (LLM) agents can
   <img src="https://img.shields.io/badge/AI%20Automation-Exploring-7C3AED?style=flat-square" alt="AI automation">
 </p>
 
+## 05 / Research roadmap — Webots to NVIDIA Isaac
+
+The current semester focuses on completing and evaluating the existing ORBIT ROS project in Webots. In parallel, I am beginning a guided familiarisation with NVIDIA Isaac Sim and Isaac Lab to prepare for a possible simulation-platform transition next semester.
+
+### Current semester — complete ORBIT ROS
+
+- Continue or complete the existing Webots-based ORBIT ROS implementation.
+- Test the current workflows across relevant scenarios and document limitations.
+- Collect reproducible measurements and evidence for the end-of-semester report.
+- Review research literature and identify open problems in reliable LLM-based robot control.
+- Organise a group brainstorming session to define research goals, gaps, and possible next experiments.
+
+### Preparation — NVIDIA Isaac ecosystem
+
+This is a learning and familiarisation phase only; Isaac Sim has not yet been set up or used for project experiments.
+
+- [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac/sim) — understand the simulator and its capabilities.
+- [Official Isaac Sim quick start](https://docs.isaacsim.omniverse.nvidia.com/6.1.0/introduction/quickstart_isaacsim.html) — review installation requirements, interface, and first steps.
+- [Isaac Sim tutorials](https://hijimasa.github.io/isaac-sim-tutorials/latest/) — follow introductory learning materials.
+- [Video tutorial playlist](https://www.youtube.com/playlist?list=PLQQ577DOyRN8rPqNkAeKa4WdAKT1CaA-G) — supplement documentation with guided demonstrations.
+- [NVIDIA Isaac Lab](https://developer.nvidia.com/isaac/lab) — learn how it supports robot learning, training, and simulation workflows.
+
+**Next semester — planned transition**
+
+Subject to suitable GPU hardware and supervisor guidance, explore moving or extending the robotics experiments into NVIDIA Isaac Sim and Isaac Lab. The goal is to assess how the richer simulation and robot-learning ecosystem could support more advanced experiments.
+
+### Research questions to investigate
+
+- How can LLM agents plan and execute robot tasks reliably across different simulation environments?
+- Which parts of the current Webots/MCP architecture can be reused in Isaac Sim?
+- How should task success, safety constraints, recovery behaviour, and execution efficiency be measured?
+- What additional value can physically based simulation and Isaac Lab provide for evaluating intelligent robot behaviour?
+
+<sub>Roadmap status: Webots/ORBIT ROS is the current project focus. Isaac Sim and Isaac Lab are currently planned learning topics, not completed implementation work.</sub>
+
 ## 05 / What I am exploring next
 
 - More reliable LLM-agent planning and execution
