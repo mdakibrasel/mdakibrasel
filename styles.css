@@ -390,6 +390,25 @@ main .page-hero p, main .hero-copy {
 ::view-transition-new(root) { animation: page-in .34s cubic-bezier(.2,.75,.25,1) both; }
 @keyframes page-in { from { opacity: .72; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes page-out { to { opacity: .82; } }
+/* Distinct, restrained slide-style entrances for each portfolio page. */
+html[data-page="home"] main { animation: page-home-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="about"] main { animation: page-about-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="projects"] main { animation: page-projects-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="orbit-ros"] main { animation: page-orbit-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="research"] main { animation: page-research-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="roadmap"] main { animation: page-roadmap-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="toolkit"] main { animation: page-toolkit-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="cv"] main { animation: page-cv-in .42s cubic-bezier(.2,.75,.25,1) both; }
+html[data-page="contact"] main { animation: page-contact-in .42s cubic-bezier(.2,.75,.25,1) both; }
+@keyframes page-home-in { from { opacity: .55; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes page-about-in { from { opacity: .55; transform: translateX(-22px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes page-projects-in { from { opacity: .45; transform: scale(.965); } to { opacity: 1; transform: scale(1); } }
+@keyframes page-orbit-in { from { opacity: .55; transform: translateY(18px) scale(.99); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes page-research-in { from { opacity: .55; transform: translateX(20px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes page-roadmap-in { from { opacity: .55; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes page-toolkit-in { from { opacity: .55; transform: translateX(-18px) skewX(-1deg); } to { opacity: 1; transform: none; } }
+@keyframes page-cv-in { from { opacity: .4; filter: blur(7px); transform: scale(1.015); } to { opacity: 1; filter: blur(0); transform: scale(1); } }
+@keyframes page-contact-in { from { opacity: .55; transform: translate(12px,12px); } to { opacity: 1; transform: translate(0,0); } }
 @media (max-width: 700px) {
   .page-hero { padding-block: 54px 30px; }
   .page-content { padding-bottom: 64px; }
@@ -401,6 +420,7 @@ main .page-hero p, main .hero-copy {
     opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important;
   }
   main h1, main .page-hero p, main .hero-copy { animation: none !important; }
+  html[data-page] main { animation: none !important; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
 }
 
@@ -870,7 +890,7 @@ body {
   }
 }
 
-/* Responsive profile portrait refinement: balanced scale, clean crop and subtle depth. */
+/* Circular portrait treatment with responsive sizing and subtle depth. */
 .hero-visual {
   min-height: clamp(330px, 34vw, 430px);
   isolation: isolate;
@@ -891,11 +911,12 @@ body {
   background: radial-gradient(ellipse, rgba(105,229,207,.07), rgba(105,229,207,0) 68%);
 }
 .portrait-frame {
-  width: clamp(230px, 23vw, 276px);
-  height: clamp(286px, 29vw, 344px);
+  width: clamp(230px, 24vw, 292px);
+  height: auto;
+  aspect-ratio: 1;
   padding: 8px;
   border: 1px solid rgba(105,229,207,.56);
-  border-radius: 132px 132px 26px 26px;
+  border-radius: 50%;
   background: linear-gradient(145deg, rgba(105,229,207,.30), rgba(140,186,255,.12) 58%, rgba(196,165,255,.12));
   box-shadow: 0 22px 64px rgba(0,0,0,.32), 0 0 0 6px rgba(105,229,207,.03), 0 0 34px rgba(105,229,207,.09);
   overflow: hidden;
@@ -907,7 +928,7 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center 24%;
-  border-radius: 124px 124px 19px 19px;
+  border-radius: 50%;
   filter: saturate(1.04) contrast(1.02);
 }
 .portrait-trigger:hover .portrait-frame {
@@ -928,15 +949,12 @@ body {
     padding: 12px;
   }
   .visual-orbit { width: 270px; }
-  .portrait-frame {
-    width: 230px;
-    height: 286px;
-  }
+  .portrait-frame { width: 230px; }
 }
 @media (max-width: 380px) {
   .hero-visual { min-height: 285px; }
   .visual-orbit { width: 250px; }
-  .portrait-frame { width: 210px; height: 263px; }
+  .portrait-frame { width: 210px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .portrait-frame { transition: none !important; }
