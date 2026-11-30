@@ -96,6 +96,13 @@
   ]
 }
 </script>
+<script>
+(() => {
+  let saved = "dark";
+  try { saved = localStorage.getItem("portfolio-theme") || "dark"; } catch (_) {}
+  document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
+})();
+</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -334,5 +341,28 @@
 })();
 </script>
 
+<script>
+(() => {
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+  const label = button?.querySelector(".theme-toggle-label");
+  const icon = button?.querySelector(".theme-toggle-icon");
+  const meta = document.querySelector('meta[name="theme-color"]');
+  const apply = (theme) => {
+    const light = theme === "light";
+    root.dataset.theme = light ? "light" : "dark";
+    if (label) label.textContent = light ? "Dark mode" : "Light mode";
+    if (icon) icon.textContent = light ? "☾" : "☀";
+    if (button) button.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+    if (meta) meta.setAttribute("content", light ? "#f4f8fc" : "#090e1b");
+  };
+  apply(root.dataset.theme || "dark");
+  button?.addEventListener("click", () => {
+    const next = root.dataset.theme === "light" ? "dark" : "light";
+    apply(next);
+    try { localStorage.setItem("portfolio-theme", next); } catch (_) {}
+  });
+})();
+</script>
 </body>
 </html>
