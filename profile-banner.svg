@@ -57,6 +57,6 @@
   <text x="711" y="216" fill="#c2b5ff" font-family="Arial, Helvetica, sans-serif" font-size="12">FastAPI · SQLite · project documentation</text>
   <text x="711" y="235" fill="#8da7b7" font-family="Arial, Helvetica, sans-serif" font-size="10.5">PARTIAL FRONTEND / BACKEND · HARDWARE PENDING</text>
   <path d="M60 270H1140" stroke="url(#accent)" stroke-opacity=".45"/>
-  <text x="60" y="288" fill="#8da7b7" font-family="Consolas, monospace" font-size="10" letter-spacing="1.1">AI  /  ROBOTICS  /  SMART CITIES</text>
+  <text x="60" y="288" fill="#8da7b7" font-family="Consolas, monospace" font-size="10" letter-spacing="1.1">BUILDING INTELLIGENT SYSTEMS  /  FROM AI TO IoT</text>
   <text x="1140" y="288" text-anchor="end" fill="#8da7b7" font-family="Consolas, monospace" font-size="10" letter-spacing="1">BUDAPEST · HU</text>
 </svg>
