@@ -15,7 +15,11 @@
 </p>
 
 <p align="center">
-  MSc Electrical Engineering student at the Budapest University of Technology and Economics (BME)
+  MSc Electrical Engineering · Budapest University of Technology and Economics (BME)
+  <br>
+  Faculty of Electrical Engineering and Informatics (VIK)
+  <br>
+  <a href="https://www.mit.bme.hu/en">Department of Artificial Intelligence and Systems Engineering (MIT)</a>
   <br>
   Embedded AI · LLM-Based Robotics · Autonomous Systems · Smart Cities
 </p>
@@ -32,7 +36,7 @@
 
 ## 01 / About
 
-I am an Electrical Engineering MSc student at BME in Budapest, Hungary, interested in the intersection of **artificial intelligence, robotics, and embedded systems**.
+I am an Electrical Engineering MSc student at the Budapest University of Technology and Economics (BME), within the **Faculty of Electrical Engineering and Informatics (VIK)** and the **Department of Artificial Intelligence and Systems Engineering (MIT)** in Budapest, Hungary. My interests sit at the intersection of **artificial intelligence, robotics, and embedded systems**.
 
 My current research direction explores how Large Language Model (LLM) agents can interpret natural-language goals, use structured tools, and control robots in simulation. I am particularly interested in reliable agent behaviour, bounded actions, feedback-driven execution, and measurable evaluation.
 
@@ -95,7 +99,7 @@ My current research direction explores how Large Language Model (LLM) agents can
   <img src="https://img.shields.io/badge/AI%20Automation-Exploring-7C3AED?style=flat-square" alt="AI automation">
 </p>
 
-## 05 / Research roadmap — Webots to NVIDIA Isaac
+## Research roadmap — Webots to NVIDIA Isaac
 
 The current semester focuses on completing and evaluating the existing ORBIT ROS project in Webots. In parallel, I am beginning a guided familiarisation with NVIDIA Isaac Sim and Isaac Lab to prepare for a possible simulation-platform transition next semester.
 
@@ -130,7 +134,7 @@ Subject to suitable GPU hardware and supervisor guidance, explore moving or exte
 
 <sub>Roadmap status: Webots/ORBIT ROS is the current project focus. Isaac Sim and Isaac Lab are currently planned learning topics, not completed implementation work.</sub>
 
-## 05 / What I am exploring next
+## Further research directions
 
 - More reliable LLM-agent planning and execution
 - Closed-loop robot control with state and feedback
@@ -138,7 +142,7 @@ Subject to suitable GPU hardware and supervisor guidance, explore moving or exte
 - Reproducible benchmarks for language-driven robot tasks
 - Human-centred intelligent environments and Smart City applications
 
-## 06 / GitHub activity
+## GitHub activity
 
 <p align="center">
   <a href="https://github.com/mdakibrasel?tab=overview">
@@ -157,7 +161,7 @@ Subject to suitable GPU hardware and supervisor guidance, explore moving or exte
 
 If a third-party statistics card is unavailable, visit the native [GitHub profile overview](https://github.com/mdakibrasel?tab=overview).
 
-## 07 / Connect
+## Connect
 
 - **Email:** [mdakibrasel@gmail.com](mailto:mdakibrasel@gmail.com)
 - **LinkedIn:** [linkedin.com/in/mdakibrasel](https://www.linkedin.com/in/mdakibrasel/)
