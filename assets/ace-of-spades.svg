@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 860" role="img" aria-labelledby="title desc">
+<title id="title">Original Ace of Spades</title><desc id="desc">An ornate black and antique-gold Ace of Spades playing card with a monumental decorative spade.</desc>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b0"/><stop offset=".22" stop-color="#c58b2e"/><stop offset=".48" stop-color="#fff0a0"/><stop offset=".72" stop-color="#9c641c"/><stop offset="1" stop-color="#f7d77a"/></linearGradient>
+ <radialGradient id="black"><stop stop-color="#24201a"/><stop offset=".58" stop-color="#11100f"/><stop offset="1" stop-color="#070809"/></radialGradient>
+ <pattern id="grain" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 9L9 0l9 9-9 9z" fill="none" stroke="#d9a94d" stroke-opacity=".08" stroke-width=".6"/><circle cx="9" cy="9" r="1" fill="#f0d28b" opacity=".08"/></pattern>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <path id="spade" d="M300 245 C270 300 164 371 158 470 C153 555 218 597 275 565 C286 559 295 548 300 535 C305 548 314 559 325 565 C382 597 447 555 442 470 C436 371 330 300 300 245Z M275 565 Q288 607 270 642 L330 642 Q312 607 325 565" />
+ <g id="corner"><path d="M0 78 Q0 20 58 0 Q30 29 78 0 Q51 34 98 17 Q69 49 104 48 Q69 60 54 99 Q42 70 0 78Z" fill="none" stroke="url(#gold)" stroke-width="2"/><path d="M8 70Q42 42 68 9M23 76Q49 52 80 31M45 86Q58 65 93 56" fill="none" stroke="url(#gold)" stroke-width="1.2"/><circle cx="55" cy="48" r="4" fill="url(#gold)"/></g>
+</defs>
+<rect x="10" y="10" width="580" height="840" rx="34" fill="#050607" stroke="url(#gold)" stroke-width="5"/>
+<rect x="23" y="23" width="554" height="814" rx="27" fill="url(#black)" stroke="#9d722c" stroke-width="1.6"/>
+<rect x="34" y="34" width="532" height="792" rx="22" fill="url(#grain)" stroke="url(#gold)" stroke-width="2"/>
+<rect x="48" y="48" width="504" height="764" rx="17" fill="none" stroke="#a8782d" stroke-width="1"/>
+<use href="#corner" x="52" y="52"/><use href="#corner" x="548" y="808" transform="rotate(180 548 808)"/>
+<g fill="url(#gold)" font-family="Georgia,serif"><text x="83" y="166" font-size="112" font-weight="bold">A</text><text x="517" y="770" font-size="112" font-weight="bold" text-anchor="end" transform="rotate(180 517 770)">A</text></g>
+<path d="M83 190 C58 225 58 252 83 270 C108 252 108 225 83 190Z" fill="url(#gold)" stroke="#fff0b0" stroke-width="2"/>
+<path d="M517 670 C492 705 492 732 517 750 C542 732 542 705 517 670Z" fill="url(#gold)" stroke="#fff0b0" stroke-width="2" transform="rotate(180 517 710)"/>
+<g fill="none" stroke="url(#gold)" stroke-width="2" opacity=".9"><path d="M190 106 Q245 63 300 106 Q355 63 410 106"/><path d="M190 754 Q245 797 300 754 Q355 797 410 754"/><path d="M300 83l12 20-12 20-12-20zM300 737l12 20-12 20-12-20z"/></g>
+<circle cx="300" cy="450" r="205" fill="none" stroke="#d8a849" stroke-opacity=".22" stroke-width="1.5"/>
+<circle cx="300" cy="450" r="187" fill="none" stroke="#f4d27b" stroke-opacity=".16" stroke-dasharray="3 9"/>
+<g transform="translate(0 10)" filter="url(#glow)"><use href="#spade" fill="#090909" stroke="url(#gold)" stroke-width="10" stroke-linejoin="round"/><use href="#spade" fill="none" stroke="#fff0ae" stroke-opacity=".6" stroke-width="2"/></g>
+<g fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round">
+<path d="M300 265 C265 230 247 220 225 235 C245 235 250 255 240 270 C220 265 210 280 220 297 C230 283 246 288 253 304"/>
+<path d="M300 265 C335 230 353 220 375 235 C355 235 350 255 360 270 C380 265 390 280 380 297 C370 283 354 288 347 304"/>
+<path d="M300 646 C260 677 242 680 224 665 C247 666 254 648 245 632 M300 646 C340 677 358 680 376 665 C353 666 346 648 355 632"/>
+<path d="M155 450q-34-30-18-62q-1 27 24 25q-18-29 8-48q-10 30 15 42 M445 450q34-30 18-62q1 27-24 25q18-29-8-48q10 30-15 42"/>
+</g>
+<g fill="url(#gold)"><circle cx="300" cy="205" r="5"/><circle cx="300" cy="695" r="5"/><path d="M300 188l8 12-8 12-8-12zM300 680l8 12-8 12-8-12z"/></g>
+<path d="M85 310Q110 285 133 315M515 550Q490 575 467 545" fill="none" stroke="#f4d27b" stroke-opacity=".4" stroke-width="2"/>
+</svg>
