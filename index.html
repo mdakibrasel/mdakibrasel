@@ -77,7 +77,8 @@
   "@id": "https://mdakibrasel.github.io/mdakibrasel/#person"
 }
 </script>
-  <link rel="stylesheet" href="styles.css?v=atom-orbit-8">
+  <script src="motion.js"></script>
+<link rel="stylesheet" href="styles.css?v=motion-control-9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -104,7 +105,7 @@
     <div class="container nav-wrap">
       <a class="brand" href="#top" aria-label="Md Akib Rasel home"><span class="brand-mark" aria-hidden="true">AR</span><span class="brand-name">MD AKIB RASEL<small>ROBOTICS · EMBEDDED AI · IoT</small></span></a>
       <div class="header-actions">
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false"><span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"><span class="theme-toggle-icon">☀</span></span></span><span class="theme-toggle-label">Light mode</span></button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false"><span class="theme-toggle-track" aria-hidden="true"><span class="theme-toggle-thumb"><span class="theme-toggle-icon">☀</span></span></span><span class="theme-toggle-label">Light mode</span></button><button class="motion-toggle" id="motion-toggle" type="button" aria-label="Turn motion effects on" aria-pressed="false" title="Motion effects are off"><svg class="motion-toggle-icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="8.5" ry="3.6" transform="rotate(-35 12 12)"></ellipse><ellipse cx="12" cy="12" rx="8.5" ry="3.6" transform="rotate(35 12 12)"></ellipse><circle cx="12" cy="12" r="1.5"></circle></svg><span class="motion-toggle-label">Motion off</span></button>
         <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="19" r="1.7"></circle></svg>
         </button>
@@ -332,7 +333,7 @@
 
     // Reveal each content section as it enters the viewport; fall back gracefully.
     const revealSections = document.querySelectorAll("main > .section");
-    if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if ("IntersectionObserver" in window && document.documentElement.dataset.motion === "on") {
       revealSections.forEach((section) => section.classList.add("motion-pending"));
       const sectionObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach((entry) => {
@@ -349,7 +350,7 @@
 
 <script>
 (() => {
-  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reduceMotion = document.documentElement.dataset.motion !== 'on';
   const revealTargets = document.querySelectorAll('main .page-hero, main > .section, main .page-content > *, main .project-card, main .focus-card, main .roadmap-card, main .contact-panel');
   if (!reduceMotion && 'IntersectionObserver' in window) {
     revealTargets.forEach((el) => el.classList.add('reveal-on-scroll'));
