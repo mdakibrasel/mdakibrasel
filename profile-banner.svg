@@ -28,8 +28,8 @@
   <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
   <ellipse cx="250" cy="180" rx="310" ry="210" fill="url(#cyan-glow)"/>
   <ellipse cx="960" cy="170" rx="300" ry="210" fill="url(#violet-glow)"/>
-  <text x="60" y="42" fill="#70ded9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.8">MD AKIB RASEL</text>
-  <text x="1140" y="42" text-anchor="end" fill="#9bb2c1" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1">BME VIK · MSc ELECTRICAL ENGINEERING</text>
+  <text x="60" y="42" fill="#70ded9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">MD AKIB RASEL / ELECTRICAL ENGINEERING</text>
+  <text x="1140" y="42" text-anchor="end" fill="#9bb2c1" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="1">AI · ROBOTICS · SMART CITIES</text>
   <text x="60" y="82" fill="#f0f8fc" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" letter-spacing="-.5">BUILDING INTELLIGENT SYSTEMS.</text>
   <rect x="58" y="101" width="526" height="150" rx="12" fill="#081523" fill-opacity=".83" stroke="#5ee7df" stroke-opacity=".35"/>
   <rect x="616" y="101" width="526" height="150" rx="12" fill="#101426" fill-opacity=".85" stroke="#9a7cff" stroke-opacity=".4"/>
@@ -55,7 +55,7 @@
   <text x="711" y="171" fill="#c1d4df" font-family="Arial, Helvetica, sans-serif" font-size="14">IoT-based smart parking monitoring</text>
   <text x="711" y="195" fill="#c2b5ff" font-family="Arial, Helvetica, sans-serif" font-size="12">My work: concept · architecture · dashboard</text>
   <text x="711" y="216" fill="#c2b5ff" font-family="Arial, Helvetica, sans-serif" font-size="12">FastAPI · SQLite · project documentation</text>
-  <text x="711" y="235" fill="#8da7b7" font-family="Arial, Helvetica, sans-serif" font-size="10.5">PARTIAL FRONTEND / BACKEND · HARDWARE PENDING</text>
+  <text x="711" y="235" fill="#8da7b7" font-family="Arial, Helvetica, sans-serif" font-size="10.5">PROJECT PAGE COMING SOON · PARTIAL UI / API · HARDWARE PENDING</text>
   <path d="M60 270H1140" stroke="url(#accent)" stroke-opacity=".45"/>
   <text x="60" y="288" fill="#8da7b7" font-family="Consolas, monospace" font-size="10" letter-spacing="1.1">BUILDING INTELLIGENT SYSTEMS  /  FROM AI TO IoT</text>
   <text x="1140" y="288" text-anchor="end" fill="#8da7b7" font-family="Consolas, monospace" font-size="10" letter-spacing="1">BUDAPEST · HU</text>

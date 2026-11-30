@@ -611,7 +611,7 @@
 
     <main id="main">
       <section class="hero" id="top" aria-labelledby="page-title">
-        <img class="banner" src="profile-banner.svg" alt="Md Akib Rasel — ORBIT ROS for LLM robot control and SmartPark IoT parking; personal SmartPark work includes concept, architecture, dashboard, API, and documentation" width="1200" height="300">
+        <img class="banner" src="profile-banner.svg" alt="Md Akib Rasel — Electrical Engineering; ORBIT ROS for LLM robot control; SmartPark IoT parking write-up coming soon, with personal work on its concept, dashboard, API, and documentation" width="1200" height="300">
         <div class="hero-grid">
           <div>
             <p class="eyebrow">Md Akib Rasel · BME VIK · MSc Electrical Engineering</p>
@@ -635,31 +635,63 @@
       </section>
 
       <section class="section" id="project" aria-labelledby="project-title">
-        <p class="section-label">Current project</p>
-        <h2 id="project-title">ORBIT ROS</h2>
+        <p class="section-label">Featured project</p>
+        <h2 id="project-title">ORBIT ROS · LLM-Controlled Humanoid in Webots</h2>
         <article class="card project-card">
-          <p class="project-meta">Humanoid robotics / Webots / MCP</p>
-          <h3>LLM-based control of a simulated NAO humanoid</h3>
-          <p>ORBIT ROS connects AI clients to a simulated NAO humanoid in Webots through the Model Context Protocol (MCP). Its public implementation includes typed robot tools, deterministic validation, guarded navigation, task planning and monitoring, optional SQLite memory, experiment manifests, and evidence capture.</p>
-          <ul class="tag-list">
-            <li>Simulation only</li>
-            <li>Bounded task execution</li>
-            <li>Research evidence</li>
-          </ul>
-          <p><a href="https://github.com/mdakibrasel/ORBIT_ROS">View the ORBIT ROS repository</a> · <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/IMPLEMENTED_VS_PROPOSED.md">Implemented scope</a></p>
+          <p class="project-meta">Research prototype · Python · Webots R2025a · Model Context Protocol</p>
+          <h3>What the repository does</h3>
+          <p>ORBIT ROS connects AI clients to a simulated NAO humanoid in a furnished Webots house. The MCP server exposes typed robot tools. Requests are validated and pass deterministic environment and motion guards before the controller acts; robot state and task results are returned for monitoring and verification.</p>
+          <p><strong>Typical flow:</strong> an AI client requests an action through MCP, the server validates its arguments, the safety layer checks the action against the house map and stop state, Webots runs the action, and status or evidence is returned to the client.</p>
+          <p>
+            <a href="https://github.com/mdakibrasel/ORBIT_ROS">Open the full GitHub repository</a> ·
+            <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/README.md">Read the repository guide and setup instructions</a> ·
+            <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/assets/orbit_architecture.svg">View the architecture</a> ·
+            <a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/IMPLEMENTED_VS_PROPOSED.md">Implemented vs. proposed features</a>
+          </p>
         </article>
-        <p class="note">The project runs in simulation; it is not a safety certification for physical robots.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Robot capabilities</h3>
+            <ul>
+              <li>Navigate to points, rooms, and visible or mapped objects; tour rooms and return home.</li>
+              <li>Inspect pose and map state, scan for obstacles, search visible objects, and capture room or camera snapshots.</li>
+              <li>Plan tasks, preview and validate plans, execute bounded actions, monitor progress, and verify outcomes.</li>
+              <li>Run directional, room, and house-cleaning workflows with pause and resume controls.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Safety, memory, and evidence</h3>
+            <ul>
+              <li>Typed input validation, house/furniture/no-go-zone checks, bump tracking, stop latch, and connection-loss handling.</li>
+              <li>Optional SQLite task memory; retrieved memories are advisory and do not replace current state or safety checks.</li>
+              <li>Experiment manifests, benchmark traces, timestamped captures, and JSON, Markdown, or CSV reports.</li>
+              <li>Limited specialist-agent coordination operates through the same robot guard; it is not multi-robot autonomy.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>What is in the repository</h3>
+            <ul>
+              <li>The Webots house world, Python/MCP controller, custom Webots PROTOs, and robot motions.</li>
+              <li>PowerShell setup and launch scripts, automated tests, architecture documentation, and evidence tools.</li>
+              <li>Windows workflow using Python 3.10+, Webots R2025a, and VS Code/MCP; consult the README for exact prerequisites and setup.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Scope and limitations</h3>
+            <p>ORBIT ROS currently controls a simulated NAO in Webots. It is not a physical-robot safety certification and does not claim physical NAO integration, general-purpose image recognition, or real human tracking.</p>
+          </article>
+        </div>
       </section>
 
 
 
       <section class="section" id="smart-city" aria-labelledby="smart-city-title">
         <p class="section-label">Smart City coursework</p>
-        <h2 id="smart-city-title">SmartPark · IoT parking concept</h2>
+        <h2 id="smart-city-title">SmartPark · IoT parking project</h2>
         <article class="card project-card">
-          <p class="project-meta">Smart City Services and Applications · Partially developed course project</p>
+          <p class="project-meta">Smart City Services and Applications · Full project write-up coming soon</p>
           <h3>Parking occupancy monitoring with IoT</h3>
-          <p>My contributions covered the project concept and system architecture, frontend dashboard, FastAPI backend, SQLite data handling, and project documentation. The presentation records the frontend and backend as partially developed; ultrasonic-sensor and ESP32 hardware integration was still pending. No experimental results are claimed.</p>
+          <p>A fuller public project page is coming soon. My coursework contributions covered the project concept and system architecture, frontend dashboard, FastAPI backend, SQLite data handling, and documentation. The presentation records the frontend and backend as partially developed; ultrasonic-sensor and ESP32 hardware integration was still pending. No experimental results are claimed.</p>
           <ul class="tag-list">
             <li>ESP32</li>
             <li>Ultrasonic sensing</li>
