@@ -91,12 +91,6 @@
     .tag-list li, .tool-tags span { font-weight: 600; }
     .nav-links a { font-weight: 700; }
     .hero-meta .meta-chip { font-weight: 600; }
-    .visual-orbit { position: absolute; width: min(100%,330px); aspect-ratio: 1; border: 1px solid rgba(121,227,202,.16); border-radius: 50%; }
-    .visual-orbit::before,.visual-orbit::after { content: ""; position: absolute; inset: 22px; border: 1px dashed rgba(133,185,255,.2); border-radius: 50%; }
-    .visual-orbit::after { inset: 54px; border-style: solid; border-color: rgba(181,164,255,.17); }
-    .visual-dot { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 22px var(--mint); }
-    .visual-dot.one { top: 13%; left: 24%; }
-    .visual-dot.two { right: 7%; top: 54%; width: 6px; height: 6px; background: var(--blue); box-shadow: 0 0 18px var(--blue); }
     .portrait-frame { position: relative; width: 205px; height: 245px; padding: 8px; border: 1px solid rgba(121,227,202,.42); border-radius: 100px 100px 24px 24px; background: linear-gradient(145deg,rgba(121,227,202,.18),rgba(133,185,255,.08)); box-shadow: var(--shadow); }
     .portrait-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 94px 94px 17px 17px; }
     .hero-bottom { display: flex; align-items: center; gap: 18px; margin-top: 68px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--subtle); font: 10px "DM Mono",monospace; letter-spacing: .12em; text-transform: uppercase; }
@@ -184,7 +178,6 @@
       .hero-copy { font-size: 15px; }
       .hero-visual { min-height: 285px; }
       .portrait-frame { width: 175px; height: 210px; }
-      .visual-orbit { width: 275px; }
       .visual-caption { right: 2%; bottom: 8px; }
       .hero-bottom { flex-wrap: wrap; gap: 8px 14px; margin-top: 45px; font-size: 9px; }
       .hero-bottom span + span::before { margin-right: 14px; }
@@ -249,7 +242,6 @@
     /* Cinematic, lightweight entrance — no blocking preloader. */
     @keyframes hero-rise { from { opacity:0; transform:translate3d(0,24px,0); filter:blur(7px); } to { opacity:1; transform:translate3d(0,0,0); filter:blur(0); } }
     @keyframes portrait-arrive { 0% { opacity:0; transform:translate3d(0,22px,0) scale(.94); filter:blur(8px); } 70% { opacity:1; transform:translate3d(0,-4px,0) scale(1.015); filter:blur(0); } 100% { opacity:1; transform:translate3d(0,0,0) scale(1); } }
-    @keyframes orbit-drift { from { transform:rotate(0deg); } to { transform:rotate(360deg); } }
     .site-header { animation:hero-rise .65s cubic-bezier(.2,.75,.25,1) both; }
     .hero .eyebrow { animation:hero-rise .7s .12s cubic-bezier(.2,.75,.25,1) both; }
     .hero h1 { animation:hero-rise .85s .22s cubic-bezier(.2,.75,.25,1) both; }
@@ -257,7 +249,6 @@
     .hero-meta { animation:hero-rise .8s .48s cubic-bezier(.2,.75,.25,1) both; }
     .hero-actions { animation:hero-rise .8s .58s cubic-bezier(.2,.75,.25,1) both; }
     .hero-visual { animation:portrait-arrive 1.15s .25s cubic-bezier(.2,.8,.2,1) both; }
-    .visual-orbit { animation:orbit-drift 75s linear infinite; }
     .hero-bottom { animation:hero-rise .8s .72s cubic-bezier(.2,.75,.25,1) both; }
     .section.motion-pending { opacity:0; transform:translateY(24px); filter:blur(4px); }
     .section.motion-visible { opacity:1; transform:translateY(0); filter:blur(0); transition:opacity .75s ease,transform .75s cubic-bezier(.2,.75,.25,1),filter .75s ease; }
@@ -296,9 +287,6 @@
     .button.primary { color:#051713; background:linear-gradient(110deg,#75efd6,#4fcbbd); border-color:transparent; box-shadow:0 9px 28px rgba(69,205,184,.16); }
     .button.primary:hover { background:#a0f5e4; box-shadow:0 13px 35px rgba(69,205,184,.22); }
     .hero-visual { min-height:430px; }
-    .visual-orbit { width:min(100%,390px); border-color:rgba(105,229,207,.2); box-shadow:0 0 80px rgba(54,170,165,.06); }
-    .visual-orbit::before { border-color:rgba(140,186,255,.22); }
-    .visual-orbit::after { border-color:rgba(196,165,255,.2); }
     .portrait-frame { width:238px; height:292px; padding:9px; border-radius:128px 128px 28px 28px; border-color:rgba(105,229,207,.58); background:linear-gradient(145deg,rgba(105,229,207,.25),rgba(140,186,255,.08)); box-shadow:0 25px 85px rgba(0,0,0,.45),0 0 45px rgba(105,229,207,.1); }
     .portrait-frame img { border-radius:119px 119px 20px 20px; }
     .hero-bottom { position:relative; z-index:1; display:flex; flex-wrap:wrap; gap:12px 34px; margin-top:78px; padding:21px 0 0; border-top:1px solid rgba(177,205,219,.13); color:#8196a2; font:10px "DM Mono",monospace; letter-spacing:.08em; }
@@ -338,7 +326,7 @@
     .contact-links a { min-width:112px; border-radius:6px; font-weight:700; }
     footer { color:#718794; }
     @media(max-width:1100px) { .nav-wrap { min-height:72px; } .hero-grid { gap:34px; } .nav-links { background:rgba(7,13,21,.96); } }
-    @media(max-width:700px) { .container { width:min(var(--max),calc(100% - 36px)); } .hero { padding:68px 0 56px; } .hero-grid { gap:30px; } h1 { font-size:clamp(49px,12.5vw,72px); } .hero-visual { min-height:330px; } .portrait-frame { width:205px; height:250px; } .visual-orbit { width:295px; } .hero-bottom { margin-top:45px; gap:12px 18px; line-height:1.7; } .section { padding:70px 0; } .section-heading { display:block; } .section-intro { margin-top:16px; } .project-card { padding:24px; } .contact-panel::after { display:none; } }
+    @media(max-width:700px) { .container { width:min(var(--max),calc(100% - 36px)); } .hero { padding:68px 0 56px; } .hero-grid { gap:30px; } h1 { font-size:clamp(49px,12.5vw,72px); } .hero-visual { min-height:330px; } .portrait-frame { width:205px; height:250px; }  .hero-bottom { margin-top:45px; gap:12px 18px; line-height:1.7; } .section { padding:70px 0; } .section-heading { display:block; } .section-intro { margin-top:16px; } .project-card { padding:24px; } .contact-panel::after { display:none; } }
     @media(max-width:430px) { .brand-mark { width:39px; height:39px; } .brand-name { font-size:11px; } .brand-name small { font-size:8px; } .hero-actions .button { width:100%; } }
 
   
@@ -950,14 +938,38 @@ body {
   86% { opacity: .3; }
   87% { opacity: .1; }
 }
-.visual-orbit {
+.atomic-field {
+  position: absolute;
   z-index: 2;
-  width: min(100%, 360px);
-  border-color: rgba(105,229,207,.14);
-  box-shadow: 0 0 54px rgba(54,170,165,.035);
+  top: 50%;
+  left: 50%;
+  width: min(100%, 400px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
 }
-.visual-orbit::before { border-color: rgba(140,186,255,.14); }
-.visual-orbit::after { border-color: rgba(196,165,255,.12); }
+.atomic-field svg { display: block; width: 100%; height: auto; overflow: visible; }
+.atom-track {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: atom-revolution 26s linear infinite;
+}
+.atom-track--blue { animation-duration: 34s; animation-direction: reverse; }
+.atom-track--violet { animation-duration: 42s; }
+.atom-path {
+  fill: none;
+  stroke: url("#atomic-orbit-gradient");
+  stroke-width: 1.15;
+  stroke-dasharray: 1 4;
+  stroke-linecap: round;
+  opacity: .8;
+  vector-effect: non-scaling-stroke;
+}
+.atom-electron { filter: drop-shadow(0 0 5px currentColor); }
+.atom-electron--mint { fill: #79e3ca; color: #79e3ca; }
+.atom-electron--blue { fill: #85b9ff; color: #85b9ff; }
+.atom-electron--violet { fill: #b5a4ff; color: #b5a4ff; }
+@keyframes atom-revolution { to { transform: rotate(1turn); } }
 .portrait-trigger {
   display: grid;
   place-items: center;
@@ -1035,17 +1047,18 @@ body {
     width: min(100%, 300px);
     padding: 12px;
   }
-  .visual-orbit { width: 270px; }
+  .atomic-field { width: 270px; }
   .portrait-frame { width: 230px; }
 }
 @media (max-width: 380px) {
   .hero-visual { min-height: 285px; }
-  .visual-orbit { width: 250px; }
+  .atomic-field { width: 250px; }
   .portrait-frame { width: 210px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .portrait-frame { transition: none !important; }
   .portrait-trigger::before { animation: none !important; }
+  .atom-track { animation: none !important; }
   .lightning-bolt { animation: none !important; opacity: .12; }
 }
 
