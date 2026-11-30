@@ -1,4 +1,11 @@
 User-agent: *
 Allow: /
 
+# Allow AI search discovery while keeping model-training crawler separate.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
 Sitemap: https://mdakibrasel.github.io/mdakibrasel/sitemap.xml
