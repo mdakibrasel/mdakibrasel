@@ -914,8 +914,42 @@ body {
   opacity: .76;
   pointer-events: none;
 }
-.visual-orbit {
+.lightning-field {
+  position: absolute;
   z-index: 1;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.lightning-field svg {
+  display: block;
+  width: min(100%, 380px);
+  height: auto;
+  overflow: visible;
+}
+.lightning-bolt {
+  fill: none;
+  stroke: url("#lightning-gradient");
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .1;
+  filter: drop-shadow(0 0 5px rgba(114,230,221,.8)) drop-shadow(0 0 14px rgba(139,169,255,.45));
+  animation: lightning-flash 9s ease-in-out infinite;
+}
+.bolt-left { --bolt-peak: .5; }
+.bolt-right { --bolt-peak: .5; animation-delay: 4.5s; }
+.lightning-bolt path + path { stroke-width: 1.6; }
+@keyframes lightning-flash {
+  0%, 84%, 100% { opacity: .1; }
+  85% { opacity: var(--bolt-peak, .5); }
+  85.5% { opacity: .16; }
+  86% { opacity: .3; }
+  87% { opacity: .1; }
+}
+.visual-orbit {
+  z-index: 2;
   width: min(100%, 360px);
   border-color: rgba(105,229,207,.14);
   box-shadow: 0 0 54px rgba(54,170,165,.035);
@@ -925,7 +959,7 @@ body {
 .portrait-trigger {
   display: grid;
   place-items: center;
-  z-index: 2;
+  z-index: 3;
   isolation: isolate;
   width: min(100%, 340px);
   padding: 16px;
@@ -985,6 +1019,11 @@ body {
   border-left-color: transparent;
   box-shadow: 0 0 18px rgba(8,123,112,.07);
 }
+:root[data-theme="light"] .lightning-bolt {
+  filter: drop-shadow(0 0 4px rgba(8,123,112,.45)) drop-shadow(0 0 12px rgba(62,126,184,.22));
+}
+:root[data-theme="light"] .bolt-left,
+:root[data-theme="light"] .bolt-right { --bolt-peak: .32; }
 @media (max-width: 700px) {
   .hero-visual {
     min-height: 310px;
@@ -1005,6 +1044,7 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .portrait-frame { transition: none !important; }
   .portrait-trigger::before { animation: none !important; }
+  .lightning-bolt { animation: none !important; opacity: .12; }
 }
 
 /* One fixed footprint on every page and for both theme labels. */
