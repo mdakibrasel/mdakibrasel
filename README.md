@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Md Akib Rasel — MSc Electrical Engineering at BME, working on LLM-based robot control" width="100%">
+  <img src="./profile-banner.svg" alt="Md Akib Rasel — MSc Electrical Engineering at BME VIK; first specialization MIT, second specialization TMIT" width="100%">
 </p>
 
 <p align="center">
