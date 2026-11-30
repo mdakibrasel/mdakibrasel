@@ -127,12 +127,21 @@
     .portrait-trigger .portrait-frame { transition: transform .28s ease, box-shadow .28s ease; }
     .portrait-trigger:hover .portrait-frame { transform: translateY(-5px) scale(1.025); box-shadow: 0 28px 90px rgba(0,0,0,.4), 0 0 34px rgba(121,227,202,.15); }
     .portrait-trigger:focus-visible { outline: 2px solid var(--mint); outline-offset: 9px; }
-    .spade-reveal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 28px; background: rgba(3,6,13,.94); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .35s ease, visibility .35s ease; backdrop-filter: blur(12px); }
+    .spade-reveal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 28px; background: radial-gradient(ellipse at center,rgba(35,28,13,.52),rgba(3,6,13,.97) 65%); opacity: 0; visibility: hidden; pointer-events: none; perspective: 1500px; transition: opacity .35s ease, visibility .35s ease; backdrop-filter: blur(14px); }
     .spade-reveal.open { opacity: 1; visibility: visible; pointer-events: auto; }
-    .spade-reveal img { display: block; width: min(900px, 92vw); max-height: 82vh; object-fit: contain; border: 1px solid rgba(255,255,255,.16); border-radius: 12px; box-shadow: 0 30px 100px rgba(0,0,0,.65); transform: perspective(1200px) rotateY(-72deg) scale(.78); opacity: 0; transition: transform .75s cubic-bezier(.2,.8,.2,1), opacity .45s ease; }
-    .spade-reveal.open img { transform: perspective(1200px) rotateY(0) scale(1); opacity: 1; }
-    .spade-close { position: absolute; top: 22px; right: 26px; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; color: #fff; background: rgba(255,255,255,.08); font: 24px/1 "DM Sans",sans-serif; cursor: pointer; }
-    .spade-close:hover { background: rgba(255,255,255,.18); }
+    .card-stage { width: min(370px,78vw); aspect-ratio: 600 / 860; perspective: 1500px; }
+    .playing-card { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transform: rotateY(-105deg) rotateZ(-8deg) scale(.82); opacity: 0; transition: transform 1s cubic-bezier(.18,.78,.22,1), opacity .45s ease; filter: drop-shadow(0 35px 65px rgba(0,0,0,.65)); }
+    .spade-reveal.open .playing-card { transform: rotateY(0) rotateZ(0) scale(1); opacity: 1; }
+    .card-face { position: absolute; inset: 0; overflow: hidden; border-radius: 20px; backface-visibility: hidden; }
+    .card-back { display: grid; place-items: center; border: 2px solid #c69b4c; background: repeating-linear-gradient(45deg,#111 0 8px,#19150e 8px 16px); box-shadow: inset 0 0 0 10px #090a0b,inset 0 0 0 12px #b68a3c; }
+    .card-back::before { content: "♠"; color: #d6ad5c; font: 180px Georgia,serif; text-shadow: 0 0 28px rgba(214,173,92,.35); }
+    .card-front { transform: rotateY(180deg); border: 1px solid rgba(255,224,151,.65); background: #080909; }
+    .card-front img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .spade-reveal.open .playing-card { transform: rotateY(180deg) rotateZ(0) scale(1); }
+    .spade-close { position: absolute; top: 22px; right: 26px; width: 46px; height: 46px; border: 1px solid rgba(255,220,150,.4); border-radius: 50%; color: #f7e5bf; background: rgba(18,16,12,.72); font: 24px/1 "DM Sans",sans-serif; cursor: pointer; transition: background .2s ease,transform .2s ease; }
+    .spade-close:hover { transform: rotate(90deg); background: rgba(198,155,76,.2); }
+    @media (max-width: 600px) { .card-stage { width: min(310px,76vw); } .spade-close { top: 14px; right: 14px; } }
+    @media (prefers-reduced-motion: reduce) { .playing-card { transition: none; } }
     .visual-orbit { position: absolute; width: min(100%,330px); aspect-ratio: 1; border: 1px solid rgba(121,227,202,.16); border-radius: 50%; }
     .visual-orbit::before,.visual-orbit::after { content: ""; position: absolute; inset: 22px; border: 1px dashed rgba(133,185,255,.2); border-radius: 50%; }
     .visual-orbit::after { inset: 54px; border-style: solid; border-color: rgba(181,164,255,.17); }
@@ -461,9 +470,14 @@
     </section>
   </main>
 
-  <div class="spade-reveal" id="spade-reveal" role="dialog" aria-modal="true" aria-label="Ace of Spades reveal" aria-hidden="true">
-    <button class="spade-close" id="spade-close" type="button" aria-label="Close image reveal">×</button>
-    <img src="assets/ace-of-spades.webp" alt="Ace of Spades artwork">
+  <div class="spade-reveal" id="spade-reveal" role="dialog" aria-modal="true" aria-label="Ace of Spades card reveal" aria-hidden="true">
+    <button class="spade-close" id="spade-close" type="button" aria-label="Close card reveal">×</button>
+    <div class="card-stage">
+      <div class="playing-card">
+        <div class="card-face card-back" aria-hidden="true"></div>
+        <div class="card-face card-front"><img src="assets/ace-of-spades.svg" alt="Original ornate black and gold Ace of Spades playing card"></div>
+      </div>
+    </div>
   </div>
   <footer><div class="container footer-inner"><span>© Md Akib Rasel · MSc Electrical Engineering · BME VIK · Budapest</span><a class="back-top" href="#top">Back to top ↑</a></div></footer>
   <script>
