@@ -964,3 +964,44 @@ body {
     padding: 5px 10px;
   }
 }
+
+
+/* Authoritative theme-switch sizing: identical on desktop, tablet and mobile. */
+.theme-toggle {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  flex: 0 0 170px !important;
+  width: 170px !important;
+  min-width: 170px !important;
+  max-width: 170px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  max-height: 44px !important;
+  padding: 5px 10px !important;
+  gap: 10px !important;
+  justify-content: flex-start !important;
+  border-radius: 999px !important;
+  white-space: nowrap !important;
+}
+.theme-toggle-track {
+  box-sizing: border-box !important;
+  flex: 0 0 64px !important;
+  width: 64px !important;
+  min-width: 64px !important;
+  height: 32px !important;
+}
+.theme-toggle-thumb {
+  width: 26px !important;
+  height: 26px !important;
+}
+:root[data-theme="light"] .theme-toggle-thumb {
+  transform: translateX(30px) !important;
+}
+.theme-toggle-label {
+  display: inline-block !important;
+  flex: 0 0 74px !important;
+  width: 74px !important;
+  min-width: 74px !important;
+  text-align: left !important;
+  white-space: nowrap !important;
+}
