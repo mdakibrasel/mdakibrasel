@@ -1163,9 +1163,9 @@ body::after {
   content: "";
   position: fixed;
   z-index: 25;
-  inset: 8px;
+  inset: clamp(4px, .7vw, 10px);
   padding: 2px;
-  border-radius: 20px;
+  border-radius: clamp(12px, 1.4vw, 20px);
   background: linear-gradient(135deg, #61f0cd 0%, #70dff0 52%, #a879f5 100%);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
@@ -1191,13 +1191,6 @@ body::after {
   --frame-opacity-high: .5;
   --frame-shadow-low: 0 0 10px rgba(8,123,112,.08);
   --frame-shadow-high: 0 0 18px rgba(8,123,112,.14), 0 0 24px rgba(136,101,207,.1);
-}
-@media (max-width: 700px) {
-  body::after {
-    inset: 5px;
-    border-width: 1.5px;
-    border-radius: 14px;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   body::after { animation: none; }
