@@ -1079,3 +1079,38 @@ body {
   text-align: left !important;
   white-space: nowrap !important;
 }
+
+.eyebrow,
+.section-kicker { font-size: 11px; }
+.hero-bottom { font-size: 11px; }
+.project-type,
+.tag-list li { font-size: 10px; }
+.project-index,
+.project-links a { font-size: 12px; }
+.education-item span,
+.project-card ul:not(.tag-list),
+.focus-card p,
+.roadmap-card p,
+.roadmap-card li,
+.status-note { font-size: 13px; }
+.project-card .summary,
+.contact-panel p { font-size: 14px; }
+.tool-tags span { font-size: 12px; }
+footer { font-size: 11px; }
+
+:root[data-theme="light"] .hero-bottom { color: var(--subtle); }
+
+@media (max-width: 700px) {
+  .page-hero .lead,
+  .section-intro { font-size: 15px; }
+  .education-item span,
+  .project-card ul:not(.tag-list),
+  .focus-card p,
+  .roadmap-card p,
+  .roadmap-card li,
+  .status-note { font-size: 14px; }
+  .project-card .summary,
+  .contact-panel p { font-size: 15px; }
+  .project-links a { font-size: 13px; }
+  .tag-list li { font-size: 11px; }
+}
