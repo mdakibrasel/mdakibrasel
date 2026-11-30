@@ -31,6 +31,13 @@ A research project exploring how an LLM-based agent can interact with a robot si
 
 *The current work is simulation-based; it has not been validated on a physical robot.*
 
+
+## Smart City coursework
+
+**SmartPark** — a proposed IoT parking-occupancy monitoring concept for the *Smart City Services and Applications* course. The proposed direction uses ultrasonic sensing with an ESP32, Wi-Fi data transmission, and a parking-availability display. This is presented as a project concept, not as a completed implementation or measured result.
+
+Academic context: [Department of Telecommunications and Artificial Intelligence (TMIT)](https://www.tmit.bme.hu/specializaciok?language=en). BME's TMIT specialization page lists the Smart City MSc Minor Specialization. This is distinct from my main department, MIT.
+
 ## Research interests
 
 - Large Language Models for robot control
