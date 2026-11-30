@@ -1,11 +1,22 @@
 User-agent: *
 Allow: /
 
-# Allow AI search discovery while keeping model-training crawler separate.
+# Search crawlers: allow discovery in AI-powered search experiences.
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+# User-initiated retrieval (not an automatic search crawler).
+User-agent: Claude-User
+Allow: /
+
+# Training crawlers are kept separate from search discovery.
 User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
 Disallow: /
 
 Sitemap: https://mdakibrasel.github.io/mdakibrasel/sitemap.xml
