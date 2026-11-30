@@ -274,20 +274,6 @@
 
   <footer><div class="container footer-inner"><span>© Md Akib Rasel · MSc Electrical Engineering · BME VIK · Budapest</span><a class="back-top" href="#top">Back to top ↑</a></div></footer>
   <script>
-    const themeToggle = document.getElementById("theme-toggle");
-    const themeToggleLabel = themeToggle.querySelector(".theme-toggle-label");
-    const themeToggleIcon = themeToggle.querySelector(".theme-toggle-icon");
-    const themeColor = document.querySelector('meta[name="theme-color"]');
-    themeToggle.addEventListener("click", () => {
-      const nextTheme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
-      document.documentElement.dataset.theme = nextTheme;
-      themeColor.setAttribute("content", nextTheme === "light" ? "#f4f8fc" : "#0b1020");
-      const nextLabel = nextTheme === "light" ? "Dark" : "Light";
-      themeToggleLabel.textContent = `${nextLabel} mode`;
-      themeToggleIcon.textContent = nextTheme === "light" ? "☾" : "☀";
-      themeToggle.setAttribute("aria-label", `Switch to ${nextLabel.toLowerCase()} theme`);
-    });
-
     const menuToggle = document.getElementById("menu-toggle");
     const primaryNav = document.getElementById("primary-nav");
     menuToggle.addEventListener("click", () => {
