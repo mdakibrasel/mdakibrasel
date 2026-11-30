@@ -156,7 +156,7 @@
     .contact-links a { min-width: 100px; padding: 11px 14px; border: 1px solid var(--line-strong); border-radius: 8px; color: var(--text); text-align: center; font-size: 12px; font-weight: 700; }
     .contact-links a:hover { border-color: var(--mint); color: var(--mint); }
     footer { padding: 25px 0 34px; border-top: 1px solid var(--line); color: var(--subtle); font: 10px "DM Mono",monospace; letter-spacing: .06em; }
-    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; column-gap: 28px; row-gap: 12px; line-height: 1.7; }
     .back-top { color: var(--muted); }
     @media (max-width: 900px) {
       .hero-grid { gap: 30px; }
@@ -340,3 +340,4 @@
     @media(max-width:430px) { .brand-mark { width:39px; height:39px; } .brand-name { font-size:11px; } .brand-name small { font-size:8px; } .hero-actions .button { width:100%; } }
 
   
+.footer-inner .back-top { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
