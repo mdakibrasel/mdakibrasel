@@ -6,9 +6,13 @@
   <img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="Md Akib Rasel" width="112" />
 </p>
 
-<h1 align="center">MD AKIB RASEL</h1>
+<p align="center"><strong>MD AKIB RASEL · NEURAL ENGINEERING LAB</strong></p>
 
-<p align="center"><strong>Building Intelligent Systems for an Autonomous Future.</strong></p>
+<h1 align="center">BUILDING INTELLIGENT SYSTEMS.</h1>
+
+<p align="center">
+  Exploring the intersection of AI, Robotics &amp; Embedded Intelligence.
+</p>
 
 <p align="center">
   MSc Electrical Engineering student at the Budapest University of Technology and Economics (BME)
