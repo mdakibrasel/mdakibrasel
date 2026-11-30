@@ -830,3 +830,42 @@ body {
     transition: none !important;
   }
 }
+
+/* Compact header-sized theme switch — preserve the reference pill style without oversized dimensions. */
+.theme-toggle {
+  width: auto;
+  min-width: 0;
+  min-height: 44px;
+  gap: 10px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+.theme-toggle-track {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 32px;
+  padding: 2px;
+}
+.theme-toggle-thumb {
+  top: 2px;
+  left: 2px;
+  width: 26px;
+  height: 26px;
+}
+.theme-toggle-icon {
+  font-size: 14px;
+}
+:root[data-theme="light"] .theme-toggle-thumb {
+  transform: translateX(30px);
+}
+@media (max-width: 700px) {
+  .theme-toggle {
+    width: auto;
+    min-width: 0;
+    min-height: 44px;
+    padding: 5px 10px;
+    gap: 9px;
+    font-size: 13px;
+  }
+}
