@@ -123,6 +123,16 @@
     .button.primary.green-pulse:hover { color: #fff; background: linear-gradient(120deg,#0b8152,#096b44); }
     .button .arrow { font-size: 17px; line-height: 1; }
     .hero-visual { position: relative; display: grid; place-items: center; min-height: 340px; }
+    .portrait-trigger { position: relative; z-index: 1; display: block; padding: 0; border: 0; border-radius: 100px 100px 24px 24px; background: transparent; cursor: pointer; }
+    .portrait-trigger .portrait-frame { transition: transform .28s ease, box-shadow .28s ease; }
+    .portrait-trigger:hover .portrait-frame { transform: translateY(-5px) scale(1.025); box-shadow: 0 28px 90px rgba(0,0,0,.4), 0 0 34px rgba(121,227,202,.15); }
+    .portrait-trigger:focus-visible { outline: 2px solid var(--mint); outline-offset: 9px; }
+    .spade-reveal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 28px; background: rgba(3,6,13,.94); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .35s ease, visibility .35s ease; backdrop-filter: blur(12px); }
+    .spade-reveal.open { opacity: 1; visibility: visible; pointer-events: auto; }
+    .spade-reveal img { display: block; width: min(900px, 92vw); max-height: 82vh; object-fit: contain; border: 1px solid rgba(255,255,255,.16); border-radius: 12px; box-shadow: 0 30px 100px rgba(0,0,0,.65); transform: perspective(1200px) rotateY(-72deg) scale(.78); opacity: 0; transition: transform .75s cubic-bezier(.2,.8,.2,1), opacity .45s ease; }
+    .spade-reveal.open img { transform: perspective(1200px) rotateY(0) scale(1); opacity: 1; }
+    .spade-close { position: absolute; top: 22px; right: 26px; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; color: #fff; background: rgba(255,255,255,.08); font: 24px/1 "DM Sans",sans-serif; cursor: pointer; }
+    .spade-close:hover { background: rgba(255,255,255,.18); }
     .visual-orbit { position: absolute; width: min(100%,330px); aspect-ratio: 1; border: 1px solid rgba(121,227,202,.16); border-radius: 50%; }
     .visual-orbit::before,.visual-orbit::after { content: ""; position: absolute; inset: 22px; border: 1px dashed rgba(133,185,255,.2); border-radius: 50%; }
     .visual-orbit::after { inset: 54px; border-style: solid; border-color: rgba(181,164,255,.17); }
@@ -325,8 +335,9 @@
           </div>
           <div class="hero-visual" aria-label="Profile portrait with abstract orbital graphic">
             <div class="visual-orbit" aria-hidden="true"><span class="visual-dot one"></span><span class="visual-dot two"></span></div>
-            <div class="portrait-frame"><img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="Portrait of Md Akib Rasel"></div>
-            
+            <button class="portrait-trigger" id="portrait-trigger" type="button" aria-label="Reveal the Ace of Spades image">
+              <span class="portrait-frame"><img src="https://avatars.githubusercontent.com/u/164069581?v=4" alt="Portrait of Md Akib Rasel"></span>
+            </button>
           </div>
         </div>
         <div class="hero-bottom"><span>Based in Budapest, Hungary</span><span>BME · Faculty of Electrical Engineering and Informatics</span><span>Research-led project portfolio</span></div>
@@ -450,6 +461,10 @@
     </section>
   </main>
 
+  <div class="spade-reveal" id="spade-reveal" role="dialog" aria-modal="true" aria-label="Ace of Spades reveal" aria-hidden="true">
+    <button class="spade-close" id="spade-close" type="button" aria-label="Close image reveal">×</button>
+    <img src="assets/ace-of-spades.webp" alt="Ace of Spades artwork">
+  </div>
   <footer><div class="container footer-inner"><span>© Md Akib Rasel · MSc Electrical Engineering · BME VIK · Budapest</span><a class="back-top" href="#top">Back to top ↑</a></div></footer>
   <script>
     const themeToggle = document.getElementById("theme-toggle");
@@ -466,6 +481,29 @@
       themeToggle.setAttribute("aria-label", `Switch to ${nextLabel.toLowerCase()} theme`);
     });
 
+    const portraitTrigger = document.getElementById("portrait-trigger");
+    const spadeReveal = document.getElementById("spade-reveal");
+    const spadeClose = document.getElementById("spade-close");
+    function openSpadeReveal() {
+      spadeReveal.classList.add("open");
+      spadeReveal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+      spadeClose.focus();
+    }
+    function closeSpadeReveal() {
+      spadeReveal.classList.remove("open");
+      spadeReveal.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      portraitTrigger.focus();
+    }
+    portraitTrigger.addEventListener("click", openSpadeReveal);
+    spadeClose.addEventListener("click", closeSpadeReveal);
+    spadeReveal.addEventListener("click", (event) => {
+      if (event.target === spadeReveal) closeSpadeReveal();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && spadeReveal.classList.contains("open")) closeSpadeReveal();
+    });
     const menuToggle = document.getElementById("menu-toggle");
     const primaryNav = document.getElementById("primary-nav");
     menuToggle.addEventListener("click", () => {
