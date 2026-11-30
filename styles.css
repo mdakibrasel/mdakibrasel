@@ -490,3 +490,132 @@ main .page-hero p, main .hero-copy {
   .panel, .project-card, .contact-panel { padding: 18px; }
   .contact-links { grid-template-columns: minmax(0,1fr); }
 }
+
+
+/* LIGHT THEME FIX — override the later dark art-direction layer as well. */
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+:root[data-theme="light"] body {
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at 75% 0%, rgba(25,111,115,.07), transparent 34rem),
+    radial-gradient(ellipse at 4% 52%, rgba(55,88,135,.055), transparent 34rem),
+    linear-gradient(180deg, #f7fbfd 0%, #eef5f8 55%, #f7fbfd 100%);
+}
+:root[data-theme="light"] body::before {
+  opacity: .28;
+  background-image:
+    linear-gradient(rgba(35,83,101,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(35,83,101,.055) 1px, transparent 1px);
+}
+:root[data-theme="light"] .site-header {
+  background: rgba(247,251,253,.9);
+  border-bottom-color: var(--line);
+}
+:root[data-theme="light"] .nav-links { background: transparent; }
+:root[data-theme="light"] .nav-links a { color: #405968; }
+:root[data-theme="light"] .nav-links a:hover,
+:root[data-theme="light"] .nav-links a[aria-current="page"] { color: #087b70; }
+:root[data-theme="light"] .nav-links .nav-cta {
+  color: #087b70;
+  border-color: rgba(8,123,112,.35);
+}
+:root[data-theme="light"] .brand-name,
+:root[data-theme="light"] .brand { color: var(--text); }
+:root[data-theme="light"] .brand-name small { color: var(--subtle); }
+:root[data-theme="light"] .eyebrow,
+:root[data-theme="light"] .hero-copy,
+:root[data-theme="light"] .section-intro,
+:root[data-theme="light"] .about-copy,
+:root[data-theme="light"] .education-item span,
+:root[data-theme="light"] .project-card .summary,
+:root[data-theme="light"] .project-card ul:not(.tag-list),
+:root[data-theme="light"] .focus-card p,
+:root[data-theme="light"] .roadmap-card p,
+:root[data-theme="light"] .roadmap-card li,
+:root[data-theme="light"] .contact-panel p {
+  color: var(--muted);
+}
+:root[data-theme="light"] .hero-period { color: var(--text); }
+:root[data-theme="light"] .meta-chip {
+  color: var(--muted);
+  border-color: var(--line);
+  background: rgba(20,50,70,.035);
+}
+:root[data-theme="light"] .panel,
+:root[data-theme="light"] .focus-card,
+:root[data-theme="light"] .roadmap-card {
+  color: var(--text);
+  border-color: var(--line);
+  background: linear-gradient(145deg, #ffffff, #f0f6f9);
+  box-shadow: 0 14px 42px rgba(18,45,65,.055);
+}
+:root[data-theme="light"] .education-item strong,
+:root[data-theme="light"] .project-card h3,
+:root[data-theme="light"] .focus-card h3,
+:root[data-theme="light"] .roadmap-card h3,
+:root[data-theme="light"] .toolkit h3 {
+  color: var(--text);
+}
+:root[data-theme="light"] .project-card {
+  color: var(--text);
+  border-color: var(--line-strong);
+  background: linear-gradient(150deg, #ffffff, #edf5f8 76%);
+  box-shadow: 0 18px 48px rgba(18,45,65,.075);
+}
+:root[data-theme="light"] .project-card:hover,
+:root[data-theme="light"] .focus-card:hover,
+:root[data-theme="light"] .roadmap-card:hover {
+  border-color: rgba(8,123,112,.38);
+  box-shadow: 0 20px 48px rgba(18,45,65,.10);
+}
+:root[data-theme="light"] .project-index,
+:root[data-theme="light"] .roadmap-status { color: var(--subtle); }
+:root[data-theme="light"] .project-type { color: #2768a5; }
+:root[data-theme="light"] .smart .project-type { color: #7159a8; }
+:root[data-theme="light"] .tag-list li,
+:root[data-theme="light"] .tool-tags span {
+  color: var(--muted);
+  border-color: var(--line-strong);
+  background: rgba(20,50,70,.035);
+}
+:root[data-theme="light"] .project-links a,
+:root[data-theme="light"] .roadmap-card a,
+:root[data-theme="light"] .education-item a { color: #087b70; }
+:root[data-theme="light"] .project-links { border-top-color: var(--line); }
+:root[data-theme="light"] .status-note {
+  color: var(--muted);
+  border-left-color: #8069bd;
+  background: rgba(113,89,184,.07);
+}
+:root[data-theme="light"] .contact-panel {
+  color: var(--text);
+  border-color: rgba(8,123,112,.25);
+  background:
+    radial-gradient(circle at 90% 0%, rgba(8,123,112,.09), transparent 24rem),
+    linear-gradient(130deg, #ffffff, #edf5f8 75%);
+  box-shadow: 0 20px 55px rgba(18,45,65,.07);
+}
+:root[data-theme="light"] .contact-links a {
+  color: var(--text);
+  border-color: var(--line-strong);
+}
+:root[data-theme="light"] .contact-links a:hover { color: #087b70; }
+:root[data-theme="light"] footer { color: var(--subtle); }
+:root[data-theme="light"] .back-top { color: var(--muted); }
+:root[data-theme="light"] .theme-toggle {
+  color: var(--text);
+  border-color: var(--line-strong);
+  background: rgba(20,50,70,.04);
+}
+:root[data-theme="light"] .theme-toggle:hover {
+  border-color: var(--mint);
+  background: rgba(8,123,112,.08);
+}
+@media (max-width: 1000px) {
+  :root[data-theme="light"] .nav-links {
+    background: rgba(247,251,253,.98);
+    border-radius: 0 0 12px 12px;
+  }
+}
