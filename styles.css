@@ -717,3 +717,29 @@ main .page-hero p, main .hero-copy {
     transition: none !important;
   }
 }
+
+
+/* Final shared theme animation: applies identically on every page. */
+html,
+body {
+  transition: background-color .38s ease, color .38s ease;
+}
+.theme-toggle-track {
+  overflow: hidden;
+  isolation: isolate;
+}
+.theme-toggle-thumb {
+  will-change: transform;
+}
+.theme-toggle:active .theme-toggle-thumb {
+  width: 23px;
+}
+.theme-toggle:active .theme-toggle-thumb {
+  transition: transform .24s cubic-bezier(.2,.85,.25,1.25), width .16s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    transition: none !important;
+  }
+}
