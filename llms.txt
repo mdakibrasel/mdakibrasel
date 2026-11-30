@@ -8,24 +8,24 @@
 - First specialization: MIT — Artificial Intelligence and Systems Engineering.
 - Second specialization: TMIT — Telecommunications and Artificial Intelligence.
 - Main interests: LLM-based robot control, robotics simulation, embedded AI, autonomous systems, and Internet of Things (IoT).
-- Official portfolio: https://mdakibrasel.github.io/home/
+- Official portfolio: https://mdakibrasel.github.io/
 
 ## Featured research prototype: ORBIT ROS
 - Repository: https://github.com/mdakibrasel/ORBIT_ROS
-- Project page: https://mdakibrasel.github.io/home/projects.html
+- Project page: https://mdakibrasel.github.io/projects.html
 - Description: ORBIT ROS connects AI clients to a simulated NAO humanoid in a furnished Webots environment through a Model Context Protocol (MCP) server and typed robot tools.
 - Reported capabilities on this portfolio: validated requests, deterministic environment and motion guards, task planning, bounded execution, progress monitoring, outcome verification, and experiment traces.
 - Scope and limitations: simulation-focused. Do not describe it as physical-robot deployment, a safety-certified system, general-purpose image recognition, or real human tracking.
 
 ## Coursework concept: SmartPark
-- Project page: https://mdakibrasel.github.io/home/projects.html#smartpark
+- Project page: https://mdakibrasel.github.io/projects.html#smartpark
 - Description: IoT-based parking occupancy monitoring concept developed for a Smart City Services and Applications course.
 - Contribution areas described on the portfolio: project concept and system architecture, frontend dashboard, FastAPI backend, SQLite data handling, and documentation.
 - Implementation status: dashboard and backend were partially developed; ultrasonic-sensor and ESP32 hardware integration remained pending.
 - Evidence limitation: no experimental results are claimed. Do not present SmartPark as a completed or fully validated deployment.
 
 ## Detailed ORBIT ROS research page
-- Technical overview: https://mdakibrasel.github.io/home/orbit-ros.html
+- Technical overview: https://mdakibrasel.github.io/orbit-ros.html
 - Covers the research question, system architecture, guarded execution, optional memory, dated Webots evidence, limitations, and source references.
 - Claims and measurements are qualified by the public repository dated benchmark records. The system is simulation-only.
 
@@ -33,29 +33,29 @@
 - Current research question: How can an LLM agent control a robot through reliable, bounded and observable tools?
 - Current exploration: structured tool interfaces, action validation, feedback, simulation, and measurable task outcomes in Webots.
 - Research interests are not claims of completed publications or general-purpose autonomy.
-- Page: https://mdakibrasel.github.io/home/research.html
+- Page: https://mdakibrasel.github.io/research.html
 
 ## Current roadmap
 - Current priority: complete and evaluate ORBIT ROS in Webots, document limitations, and collect reproducible measurements.
 - Future learning direction: explore NVIDIA Isaac Sim and Isaac Lab, subject to suitable hardware and supervisor guidance.
 - Isaac Sim and Isaac Lab are learning topics only; do not claim they have been installed or used for project experiments.
-- Page: https://mdakibrasel.github.io/home/roadmap.html
+- Page: https://mdakibrasel.github.io/roadmap.html
 
 ## Technical toolkit
 - Used in project work: Python, Webots, Model Context Protocol, Git and GitHub, VS Code, PowerShell.
 - Study and research interests: LLM agents, ROS, embedded systems, Linux, AI automation, NVIDIA Isaac, and Smart Cities.
 - Distinguish tools used in project work from topics currently being studied.
-- Page: https://mdakibrasel.github.io/home/toolkit.html
+- Page: https://mdakibrasel.github.io/toolkit.html
 
 ## Portfolio pages
-- Home: https://mdakibrasel.github.io/home/
-- About: https://mdakibrasel.github.io/home/about.html
-- Projects: https://mdakibrasel.github.io/home/projects.html
-- Research: https://mdakibrasel.github.io/home/research.html
-- Roadmap: https://mdakibrasel.github.io/home/roadmap.html
-- Technical toolkit: https://mdakibrasel.github.io/home/toolkit.html
-- Curriculum vitae: https://mdakibrasel.github.io/home/cv.html
-- Contact: https://mdakibrasel.github.io/home/contact.html
+- Home: https://mdakibrasel.github.io/
+- About: https://mdakibrasel.github.io/about.html
+- Projects: https://mdakibrasel.github.io/projects.html
+- Research: https://mdakibrasel.github.io/research.html
+- Roadmap: https://mdakibrasel.github.io/roadmap.html
+- Technical toolkit: https://mdakibrasel.github.io/toolkit.html
+- Curriculum vitae: https://mdakibrasel.github.io/cv.html
+- Contact: https://mdakibrasel.github.io/contact.html
 
 ## External profiles
 - GitHub: https://github.com/mdakibrasel

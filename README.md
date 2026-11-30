@@ -71,4 +71,4 @@ A research project exploring how an LLM-based agent can interact with a robot si
 - [GitHub](https://github.com/mdakibrasel)
 - [LinkedIn](https://www.linkedin.com/in/mdakibrasel/)
 - [Email](mailto:mdakibrasel@gmail.com)
-- [Portfolio](https://mdakibrasel.github.io/home/)
+- [Portfolio](https://mdakibrasel.github.io/)
