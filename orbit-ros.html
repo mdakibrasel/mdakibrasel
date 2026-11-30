@@ -133,4 +133,26 @@
 </main>
 <footer><div class="container footer-inner"><span>© 2026 Md Akib Rasel</span><span>ROBOTICS · EMBEDDED AI · IoT</span><a class="back-top" href="index.html">Back to home ↑</a></div></footer>
 <script>const menu=document.getElementById('menu-toggle');const navEl=document.getElementById('primary-nav');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));navEl.classList.toggle('open',open);});</script>
+
+<script>
+(() => {
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealTargets = document.querySelectorAll('main .page-hero, main > .section, main .page-content > *, main .project-card, main .focus-card, main .roadmap-card, main .contact-panel');
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    revealTargets.forEach((el) => el.classList.add('reveal-on-scroll'));
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.10, rootMargin: '0px 0px -36px 0px' });
+    revealTargets.forEach((el) => observer.observe(el));
+  } else {
+    revealTargets.forEach((el) => el.classList.add('is-visible'));
+  }
+})();
+</script>
+
 </body></html>
