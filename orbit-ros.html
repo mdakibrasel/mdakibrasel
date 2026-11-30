@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070d15">
+<meta name="author" content="Md Akib Rasel">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="description" content="ORBIT ROS is a Webots R2025a research prototype for guarded LLM-assisted control of a simulated NAO humanoid through typed MCP tools. Explore its architecture, safety model, memory, evaluation evidence and limitations.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Md Akib Rasel">
+<meta property="og:title" content="ORBIT ROS | LLM-Assisted Humanoid Robot Control in Webots">
+<meta property="og:description" content="A simulation-focused research prototype connecting AI clients to a Webots NAO through typed MCP tools, deterministic validation and guarded execution.">
+<meta property="og:url" content="https://mdakibrasel.github.io/mdakibrasel/orbit-ros.html">
+<meta property="og:image" content="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ORBIT ROS | LLM-Assisted Humanoid Robot Control in Webots">
+<meta name="twitter:description" content="Architecture, safety model, memory, evaluation evidence and limitations of ORBIT ROS.">
+<meta name="twitter:image" content="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png">
+<link rel="canonical" href="https://mdakibrasel.github.io/mdakibrasel/orbit-ros.html">
+<title>ORBIT ROS | LLM-Assisted Humanoid Robot Control in Webots — Md Akib Rasel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"TechArticle",
+      "@id":"https://mdakibrasel.github.io/mdakibrasel/orbit-ros.html#article",
+      "headline":"ORBIT ROS: LLM-Assisted Guarded Control of a Simulated NAO Humanoid in Webots",
+      "description":"Technical project report describing ORBIT ROS architecture, typed MCP tools, deterministic motion validation, optional SQLite task memory, simulation experiments and limitations.",
+      "mainEntityOfPage":"https://mdakibrasel.github.io/mdakibrasel/orbit-ros.html",
+      "author":{"@id":"https://mdakibrasel.github.io/mdakibrasel/#person"},
+      "publisher":{"@id":"https://mdakibrasel.github.io/mdakibrasel/#person"},
+      "image":"https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png",
+      "about":["LLM-based robot control","Model Context Protocol","Webots","Humanoid robotics","Robot safety validation"],
+      "inLanguage":"en",
+      "dateModified":"2026-11-30"
+    },
+    {
+      "@type":"BreadcrumbList",
+      "itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://mdakibrasel.github.io/mdakibrasel/"},
+        {"@type":"ListItem","position":2,"name":"Research","item":"https://mdakibrasel.github.io/mdakibrasel/research.html"},
+        {"@type":"ListItem","position":3,"name":"ORBIT ROS","item":"https://mdakibrasel.github.io/mdakibrasel/orbit-ros.html"}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="Md Akib Rasel home"><span class="brand-mark">AR</span><span class="brand-name">MD AKIB RASEL<small>ROBOTICS · EMBEDDED AI · IoT</small></span></a>
+<button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="19" r="1.7"></circle></svg></button>
+<nav class="nav-links" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="research.html" aria-current="page">Research</a><a href="roadmap.html">Roadmap</a><a href="toolkit.html">Toolkit</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="page-hero"><div class="container">
+<p class="section-kicker">RESEARCH PROJECT / ORBIT ROS</p>
+<h1>Guarded language-model<br><em>control in simulation.</em></h1>
+<p class="lead">ORBIT ROS connects AI clients to a simulated NAO humanoid in a furnished Webots house through typed Model Context Protocol (MCP) tools, deterministic validation and a guarded execution path.</p>
+<div class="project-links"><a href="https://github.com/mdakibrasel/ORBIT_ROS" target="_blank" rel="noopener">Source code ↗</a><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture notes ↗</a><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/benchmarks/benchmark-results.md" target="_blank" rel="noopener">Benchmark evidence ↗</a></div>
+</div></section>
+<section class="page-content"><div class="container">
+<figure class="panel"><img src="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/screenshots/01_Webots_Environment/20261124T074638Z_live_retry_webots.png" alt="NAO humanoid inside the furnished ORBIT ROS Webots house simulation" loading="lazy" style="width:100%;height:auto;border-radius:12px"><figcaption class="status-note">Webots simulation environment. This image documents the scene; it is not, by itself, evidence of successful task execution.</figcaption></figure>
+
+<article class="panel"><p class="section-kicker">01 / RESEARCH PROBLEM</p><h2>How can natural-language goals be translated into robot actions without giving an LLM unrestricted control?</h2>
+<p class="about-copy">Language models can interpret instructions and select tools, but a generated action should not be treated as inherently valid or safe. ORBIT explores an architecture in which the model proposes actions through a typed interface while deterministic software validates arguments, checks preconditions and mediates motion before it reaches the simulator.</p>
+<p class="about-copy">The work is a simulation-based engineering prototype. It studies tool-mediated control, bounded execution, state feedback, task verification and evidence capture rather than claiming general-purpose autonomy.</p></article>
+
+<article class="panel"><p class="section-kicker">02 / SYSTEM ARCHITECTURE</p><h2>One guarded path from tool request to simulated motion</h2>
+<p class="about-copy">An MCP client communicates with the ORBIT server over stdio using JSON-RPC. The server exposes typed tools and routes robot calls through a single session. The Webots R2025a NAO is controlled through an external Supervisor controller on the local controller connection.</p>
+<div class="focus-grid">
+<article class="focus-card"><h3>AI client and MCP</h3><p>VS Code Agent and local text or voice clients request actions through MCP tools. Provider-backed planning is optional; Webots-only MCP control does not require a model API key.</p></article>
+<article class="focus-card"><h3>Session and tool registry</h3><p>The session checks call budgets, tool names, typed arguments and action preconditions before forwarding a robot command.</p></article>
+<article class="focus-card"><h3>Deterministic guard</h3><p>The guard checks house bounds, furniture and known obstacles, bump obstacles, no-go zones, stop state and upright/fallen state.</p></article>
+<article class="focus-card"><h3>Webots NAO backend</h3><p>The Webots backend executes the permitted motion and reads the resulting simulator pose back for state updates and verification.</p></article>
+</div>
+<img src="https://github.com/mdakibrasel/ORBIT_ROS/raw/main/docs/assets/orbit_architecture.svg" alt="ORBIT ROS architecture showing AI client, MCP server, safety layer, Webots NAO, house map and optional memory" loading="lazy" style="width:100%;height:auto;margin-top:24px;border-radius:12px">
+</article>
+
+<article class="panel"><p class="section-kicker">03 / EXECUTION AND SAFETY</p><h2>Validation is separate from language-model reasoning</h2>
+<p class="about-copy">The documented robot-call path is: typed argument validation, stop/fall preconditions, deterministic guard checks, primitive motion or guarded plan expansion, simulator pose read-back, verification and audit logging. Multi-step macros expand into primitive motions, and each primitive is checked again.</p>
+<ul><li>Invalid arguments and failed preconditions are rejected before motion.</li><li>The guard can veto paths that violate mapped bounds, known obstacles or no-go zones.</li><li><code>stop_robot</code> latches motion until the scene is reloaded.</li><li>After detected Webots connection loss, an interrupted action is not automatically replayed.</li><li>Long-running tasks can use asynchronous start, status polling and cooperative cancellation at safe motion boundaries.</li></ul>
+<p class="status-note">These are software safeguards within a simulator. They are not a safety certification, a guarantee against all simulated failures, or evidence of safety on physical hardware.</p></article>
+
+<article class="panel"><p class="section-kicker">04 / MEMORY AND PLANNING</p><h2>Persistent task experience remains advisory</h2>
+<p class="about-copy">ORBIT includes optional SQLite-based episodic and semantic memory. Task records can store instructions, normalized goals, poses, planned and executed actions, outcomes and provenance. Retrieved strategies may inform a later planning request, but current observations, argument validation and the deterministic guard remain authoritative.</p>
+<p class="about-copy">The project also documents a plan–validate–execute–verify–repair direction and specialist-agent coordination. Specialist recommendations remain advisory by default; when execution is requested, the recommended action still passes through the ordinary robot-call and guard path.</p>
+</article>
+
+<article class="panel"><p class="section-kicker">05 / EXPERIMENTAL EVIDENCE</p><h2>What has been tested so far</h2>
+<p class="about-copy">The repository records dated live Webots trials, software tests, experiment manifests, pose read-backs, screenshots and task certificates. The figures below are specific to the recorded configurations and dates, not universal performance claims.</p>
+<div class="focus-grid">
+<article class="focus-card"><h3>Kitchen navigation</h3><p>One dated three-trial live benchmark recorded 3/3 successful kitchen arrivals, with a mean final goal distance of 0.235 m and mean 66 motions. This is a small scenario-specific sample.</p></article>
+<article class="focus-card"><h3>No-go-zone checks</h3><p>A recorded three-attempt repetition blocked all three attempts and recorded zero zone entries. This does not prove every unsafe trajectory is prevented.</p></article>
+<article class="focus-card"><h3>Stop-latch checks</h3><p>Three recorded attempts after stop were rejected, with pose unchanged in all three trials.</p></article>
+<article class="focus-card"><h3>Software tests</h3><p>The project README records 725 passed tests and 21 passed subtests on 2026-11-28. This is software test evidence, not a live-robot or physical-robot validation result.</p></article>
+</div>
+<p class="status-note">The benchmark report also records mixed and failed outcomes, single-pair comparisons without statistical significance, and a synchronous-tool timeout limitation. Results should be read with their original qualifications.</p>
+<p class="project-links"><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/benchmarks/benchmark-results.md" target="_blank" rel="noopener">Read dated benchmark records ↗</a><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/IMPLEMENTED_VS_PROPOSED.md" target="_blank" rel="noopener">Implemented vs proposed ↗</a></p>
+</article>
+
+<article class="panel"><p class="section-kicker">06 / LIMITATIONS</p><h2>Scope boundaries</h2>
+<ul>
+<li>The project controls a simulated NAO in Webots; physical NAO deployment is not implemented.</li>
+<li>The house map is predefined. General-purpose visual recognition and SLAM are not provided.</li>
+<li>Visible-object descriptions and search are map/field-of-view based, not trained camera-image recognition.</li>
+<li>Battery telemetry, joint temperature and motor-load telemetry are not implemented.</li>
+<li>Cleaning coverage is estimated from brush paths, not measured by dirt sensors.</li>
+<li>Specialist coordination is limited; it is not multi-robot autonomy.</li>
+<li>Successful selected trials do not establish that every route, starting pose, instruction or provider configuration works.</li>
+</ul>
+<p class="about-copy">The distinction between implemented, proposed and not-yet-claimed features is maintained in the project's implementation-status document.</p>
+</article>
+
+<article class="panel"><p class="section-kicker">07 / REPRODUCIBILITY</p><h2>Code, test and evidence trail</h2>
+<p class="about-copy">The public repository contains the MCP server, Webots world and assets, Python controller code, tool registry, tests, experiment manifests, documentation and dated benchmark summaries. The README documents Windows setup with Python 3.10 or later and Webots R2025a.</p>
+<ul>
+<li><a href="https://github.com/mdakibrasel/ORBIT_ROS" target="_blank" rel="noopener">Source repository</a></li>
+<li><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">System architecture</a></li>
+<li><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/SAFETY.md" target="_blank" rel="noopener">Safety model</a></li>
+<li><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/MCP_TOOLS.md" target="_blank" rel="noopener">MCP tool reference</a></li>
+<li><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/docs/IMPLEMENTED_VS_PROPOSED.md" target="_blank" rel="noopener">Implementation status</a></li>
+<li><a href="https://github.com/mdakibrasel/ORBIT_ROS/blob/main/benchmarks/benchmark-results.md" target="_blank" rel="noopener">Benchmark results and qualifications</a></li>
+</ul>
+</article>
+</div></section>
+</main>
+<footer><div class="container"><span>© 2026 Md Akib Rasel</span><span>ROBOTICS · EMBEDDED AI · IoT</span><a href="index.html">Back to home ↑</a></div></footer>
+<script>const menu=document.getElementById('menu-toggle');const navEl=document.getElementById('primary-nav');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));navEl.classList.toggle('open',open);});</script>
+</body></html>
