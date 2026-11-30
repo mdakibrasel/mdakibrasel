@@ -11,9 +11,11 @@
 
 ## Profile
 
-MSc student in Electrical Engineering at the **Budapest University of Technology and Economics (BME)**, Faculty of Electrical Engineering and Informatics (VIK), Department of Artificial Intelligence and Systems Engineering (MIT), Budapest, Hungary.
+MSc student in Electrical Engineering at the **Budapest University of Technology and Economics (BME)**, **Faculty of Electrical Engineering and Informatics (VIK)**, Budapest, Hungary.
 
-**Specializations:** 1. **MIT** — Department of Artificial Intelligence and Systems Engineering; 2. **TMIT** — Department of Telecommunications and Artificial Intelligence.
+**Specializations within BME VIK:**
+1. **First specialization — MIT:** Department of Artificial Intelligence and Systems Engineering.
+2. **Second specialization — TMIT:** Department of Telecommunications and Artificial Intelligence.
 
 My current project focuses on **LLM-based control of a simulated NAO humanoid using Webots and the Model Context Protocol (MCP)**.
 
@@ -38,7 +40,7 @@ A research project exploring how an LLM-based agent can interact with a robot si
 
 **SmartPark** — a proposed IoT parking-occupancy monitoring concept for the *Smart City Services and Applications* course. The proposed direction uses ultrasonic sensing with an ESP32, Wi-Fi data transmission, and a parking-availability display. This is presented as a project concept, not as a completed implementation or measured result.
 
-**Second specialization (TMIT):** [Department of Telecommunications and Artificial Intelligence](https://www.tmit.bme.hu/specializaciok?language=en). Its specialization page lists the Smart City MSc Minor Specialization. **First specialization: MIT** — Department of Artificial Intelligence and Systems Engineering.
+The Smart City coursework is associated with my **second specialization within BME VIK: TMIT** — [Department of Telecommunications and Artificial Intelligence](https://www.tmit.bme.hu/specializaciok?language=en). My **first specialization within BME VIK is MIT** — Department of Artificial Intelligence and Systems Engineering.
 
 ## Research interests
 
