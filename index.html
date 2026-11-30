@@ -96,13 +96,7 @@
   ]
 }
 </script>
-<script>
-(() => {
-  let saved = "dark";
-  try { saved = localStorage.getItem("portfolio-theme") || "dark"; } catch (_) {}
-  document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
-})();
-</script>
+
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -331,22 +325,46 @@
 (() => {
   const root = document.documentElement;
   const button = document.getElementById("theme-toggle");
-  const label = button?.querySelector(".theme-toggle-label");
-  const icon = button?.querySelector(".theme-toggle-icon");
+  if (!button || button.dataset.themeReady === "true") return;
+
+  const label = button.querySelector(".theme-toggle-label");
+  const icon = button.querySelector(".theme-toggle-icon");
   const meta = document.querySelector('meta[name="theme-color"]');
-  const apply = (theme) => {
-    const light = theme === "light";
-    root.dataset.theme = light ? "light" : "dark";
-    if (label) label.textContent = light ? "Dark mode" : "Light mode";
-    if (icon) icon.textContent = light ? "☾" : "☀";
-    if (button) button.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
-    if (meta) meta.setAttribute("content", light ? "#f4f8fc" : "#090e1b");
+  const storageKey = "portfolio-theme";
+
+  const readSavedTheme = () => {
+    try {
+      const saved = localStorage.getItem(storageKey);
+      return saved === "light" || saved === "dark" ? saved : "dark";
+    } catch (_) {
+      return root.dataset.theme === "light" ? "light" : "dark";
+    }
   };
-  apply(root.dataset.theme || "dark");
-  button?.addEventListener("click", () => {
-    const next = root.dataset.theme === "light" ? "dark" : "light";
-    apply(next);
-    try { localStorage.setItem("portfolio-theme", next); } catch (_) {}
+
+  const applyTheme = (theme, persist = false) => {
+    const selected = theme === "light" ? "light" : "dark";
+    const isLight = selected === "light";
+    root.dataset.theme = selected;
+    if (label) label.textContent = isLight ? "Dark mode" : "Light mode";
+    if (icon) icon.textContent = isLight ? "☾" : "☀";
+    button.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+    button.setAttribute("aria-pressed", String(isLight));
+    if (meta) meta.setAttribute("content", isLight ? "#f4f8fc" : "#090e1b");
+    if (persist) {
+      try { localStorage.setItem(storageKey, selected); } catch (_) {}
+    }
+  };
+
+  applyTheme(readSavedTheme());
+  button.dataset.themeReady = "true";
+  button.addEventListener("click", () => {
+    applyTheme(root.dataset.theme === "light" ? "dark" : "light", true);
+  });
+
+  window.addEventListener("storage", (event) => {
+    if (event.key === storageKey && (event.newValue === "light" || event.newValue === "dark")) {
+      applyTheme(event.newValue, false);
+    }
   });
 })();
 </script>
