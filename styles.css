@@ -1154,3 +1154,49 @@ footer { font-size: 11px; }
   .project-links a { font-size: 13px; }
   .tag-list li { font-size: 11px; }
 }
+
+body::after {
+  --frame-opacity-low: .68;
+  --frame-opacity-high: .94;
+  --frame-shadow-low: 0 0 12px rgba(91,238,207,.12);
+  --frame-shadow-high: 0 0 24px rgba(91,238,207,.2), 0 0 34px rgba(169,120,245,.14);
+  content: "";
+  position: fixed;
+  z-index: 25;
+  inset: 8px;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  background:
+    linear-gradient(transparent, transparent) padding-box,
+    linear-gradient(135deg, #61f0cd 0%, #70dff0 52%, #a879f5 100%) border-box;
+  box-shadow: var(--frame-shadow-low);
+  opacity: var(--frame-opacity-low);
+  pointer-events: none;
+  animation: viewport-frame-glow 5s ease-in-out infinite alternate;
+}
+@keyframes viewport-frame-glow {
+  from {
+    opacity: var(--frame-opacity-low);
+    box-shadow: var(--frame-shadow-low);
+  }
+  to {
+    opacity: var(--frame-opacity-high);
+    box-shadow: var(--frame-shadow-high);
+  }
+}
+:root[data-theme="light"] body::after {
+  --frame-opacity-low: .3;
+  --frame-opacity-high: .5;
+  --frame-shadow-low: 0 0 10px rgba(8,123,112,.08);
+  --frame-shadow-high: 0 0 18px rgba(8,123,112,.14), 0 0 24px rgba(136,101,207,.1);
+}
+@media (max-width: 700px) {
+  body::after {
+    inset: 5px;
+    border-width: 1.5px;
+    border-radius: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::after { animation: none; }
+}
