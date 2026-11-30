@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Md Akib Rasel — MSc Electrical Engineering at BME VIK; first specialization MIT, second specialization TMIT" width="100%">
+  <img src="./profile-banner.svg" alt="Md Akib Rasel — SmartPark IoT parking project; personal work on the concept, architecture, dashboard, API, data handling, and documentation" width="100%">
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ A research project exploring how an LLM-based agent can interact with a robot si
 
 ## Smart City coursework
 
-**SmartPark** — a proposed IoT parking-occupancy monitoring concept for the *Smart City Services and Applications* course. The proposed direction uses ultrasonic sensing with an ESP32, Wi-Fi data transmission, and a parking-availability display. This is presented as a project concept, not as a completed implementation or measured result.
+**SmartPark** — an IoT-based parking-occupancy project for the *Smart City Services and Applications* course. My contributions covered the project concept and system architecture, frontend dashboard, FastAPI backend, SQLite data handling, and documentation. The presentation records the frontend and backend as partially developed; sensor and ESP32 hardware integration was still pending, and no experimental results are claimed.
 
 The Smart City coursework is associated with my **second specialization within BME VIK: TMIT** — [Department of Telecommunications and Artificial Intelligence](https://www.tmit.bme.hu/specializaciok?language=en). My **first specialization within BME VIK is MIT** — Department of Artificial Intelligence and Systems Engineering.
 
