@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://mdakibrasel.github.io/mdakibrasel/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://mdakibrasel.github.io/mdakibrasel/</loc></url>
+  <url><loc>https://mdakibrasel.github.io/mdakibrasel/about.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/mdakibrasel/projects.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/mdakibrasel/research.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/mdakibrasel/roadmap.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/mdakibrasel/toolkit.html</loc></url>
+  <url><loc>https://mdakibrasel.github.io/mdakibrasel/contact.html</loc></url>
 </urlset>
