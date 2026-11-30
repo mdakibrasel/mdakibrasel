@@ -932,3 +932,35 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .portrait-frame { transition: none !important; }
 }
+
+/* One fixed footprint on every page and for both theme labels. */
+.theme-toggle {
+  box-sizing: border-box;
+  width: 170px;
+  min-width: 170px;
+  height: 44px;
+  min-height: 44px;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 5px 10px;
+}
+.theme-toggle-track {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 32px;
+}
+.theme-toggle-label {
+  display: inline-block;
+  width: 74px;
+  text-align: left;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .theme-toggle {
+    width: 170px;
+    min-width: 170px;
+    height: 44px;
+    min-height: 44px;
+    padding: 5px 10px;
+  }
+}
