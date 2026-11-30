@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Md Akib Rasel — MSc Electrical Engineering at BME</title>
-  <desc id="desc">Futuristic technical banner with a subtle circuit grid and academic robotics research focus.</desc>
+  <title id="title">Md Akib Rasel — MSc Electrical Engineering at BME VIK; first specialization MIT, second specialization TMIT</title>
+  <desc id="desc">MSc Electrical Engineering at Budapest University of Technology and Economics, Faculty of Electrical Engineering and Informatics (VIK). First specialization: MIT, Department of Artificial Intelligence and Systems Engineering. Second specialization: TMIT, Department of Telecommunications and Artificial Intelligence.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050a14"/>
@@ -37,10 +37,12 @@
     <path d="M-112 0H112M0-112V112M-68-68L68 68M68-68L-68 68" stroke-opacity=".16"/>
   </g>
   <rect x="58" y="48" width="4" height="184" rx="2" fill="url(#accent)"/>
-  <text x="88" y="102" fill="#f0f8fc" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" letter-spacing="-.8">Md Akib Rasel</text>
-  <text x="90" y="145" fill="#c1d4df" font-family="Arial, Helvetica, sans-serif" font-size="21">MSc Electrical Engineering</text>
-  <text x="90" y="178" fill="#91aab9" font-family="Arial, Helvetica, sans-serif" font-size="16">BME · Faculty of Electrical Engineering and Informatics</text>
-  <text x="90" y="202" fill="#91aab9" font-family="Arial, Helvetica, sans-serif" font-size="16">Department of Artificial Intelligence and Systems Engineering (MIT)</text>
-  <text x="90" y="263" fill="#70ded9" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2">LLM ROBOT CONTROL   /   WEBOTS   /   MCP</text>
+  <text x="88" y="82" fill="#f0f8fc" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" letter-spacing="-.8">Md Akib Rasel</text>
+  <text x="90" y="119" fill="#c1d4df" font-family="Arial, Helvetica, sans-serif" font-size="19">MSc Electrical Engineering</text>
+  <text x="90" y="151" fill="#91aab9" font-family="Arial, Helvetica, sans-serif" font-size="14">Budapest University of Technology and Economics (BME)</text>
+  <text x="90" y="173" fill="#91aab9" font-family="Arial, Helvetica, sans-serif" font-size="14">Faculty of Electrical Engineering and Informatics (VIK)</text>
+  <text x="90" y="201" fill="#70ded9" font-family="Arial, Helvetica, sans-serif" font-size="13.5">1st specialization: MIT — Artificial Intelligence and Systems Engineering</text>
+  <text x="90" y="223" fill="#70ded9" font-family="Arial, Helvetica, sans-serif" font-size="13.5">2nd specialization: TMIT — Telecommunications and Artificial Intelligence</text>
+  <text x="90" y="270" fill="#70ded9" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.5">LLM ROBOT CONTROL   /   WEBOTS   /   MCP</text>
   <text x="1138" y="263" text-anchor="end" fill="#8aa7ba" font-family="Consolas, monospace" font-size="11" letter-spacing="1">BUDAPEST · HU</text>
 </svg>
