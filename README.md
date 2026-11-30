@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Md Akib Rasel — SmartPark IoT parking project; personal work on the concept, architecture, dashboard, API, data handling, and documentation" width="100%">
+  <img src="./profile-banner.svg" alt="Md Akib Rasel — ORBIT ROS for LLM robot control and SmartPark IoT parking; personal SmartPark work includes concept, architecture, dashboard, API, and documentation" width="100%">
 </p>
 
 <p align="center">
