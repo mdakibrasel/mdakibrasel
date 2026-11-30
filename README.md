@@ -40,8 +40,6 @@ A research project exploring how an LLM-based agent can interact with a robot si
 
 **SmartPark** — an IoT-based parking-occupancy project for the *Smart City Services and Applications* course. My contributions covered the project concept and system architecture, frontend dashboard, FastAPI backend, SQLite data handling, and documentation. The presentation records the frontend and backend as partially developed; sensor and ESP32 hardware integration was still pending, and no experimental results are claimed.
 
-The Smart City coursework is associated with my **second specialization within BME VIK: TMIT** — [Department of Telecommunications and Artificial Intelligence](https://www.tmit.bme.hu/specializaciok?language=en).
-
 ## Research interests
 
 - Large Language Models for robot control
