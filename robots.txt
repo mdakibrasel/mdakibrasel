@@ -12,6 +12,9 @@ User-agent: PerplexityBot
 Allow: /
 
 # User-initiated retrieval agents.
+User-agent: ChatGPT-User
+Allow: /
+
 User-agent: Claude-User
 Allow: /
 

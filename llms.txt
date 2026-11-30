@@ -54,6 +54,7 @@
 - Research: https://mdakibrasel.github.io/mdakibrasel/research.html
 - Roadmap: https://mdakibrasel.github.io/mdakibrasel/roadmap.html
 - Technical toolkit: https://mdakibrasel.github.io/mdakibrasel/toolkit.html
+- Curriculum vitae: https://mdakibrasel.github.io/mdakibrasel/cv.html
 - Contact: https://mdakibrasel.github.io/mdakibrasel/contact.html
 
 ## External profiles
