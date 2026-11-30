@@ -1281,3 +1281,25 @@ body::after {
 @media (max-width: 700px) {
   .motion-toggle { min-width: 40px; min-height: 40px; padding: 5px; }
 }
+
+@media (min-width: 1101px) {
+  .hero { padding-top: clamp(72px, 8vw, 108px); }
+  .hero::after {
+    right: -8%;
+    width: min(44vw, 560px);
+    box-shadow: 0 0 0 40px rgba(105,229,207,.016), 0 0 0 80px rgba(105,229,207,.012);
+  }
+  .eyebrow { letter-spacing: .14em; }
+  .nav-links a { position: relative; }
+  .nav-links a[aria-current="page"] { color: var(--text); }
+  .nav-links a[aria-current="page"]:not(.nav-cta)::after {
+    position: absolute;
+    right: 0;
+    bottom: -8px;
+    left: 0;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--mint);
+    content: "";
+  }
+}
