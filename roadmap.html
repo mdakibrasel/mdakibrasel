@@ -77,13 +77,7 @@
   ]
 }
 </script>
-<script>
-(() => {
-  let saved = "dark";
-  try { saved = localStorage.getItem("portfolio-theme") || "dark"; } catch (_) {}
-  document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
-})();
-</script>
+
 </head><body><header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="Md Akib Rasel home"><span class="brand-mark">AR</span><span class="brand-name">MD AKIB RASEL<small>ROBOTICS · EMBEDDED AI · IoT</small></span></a><div class="header-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme"><span class="theme-toggle-icon" aria-hidden="true">☀</span><span class="theme-toggle-label">Light mode</span></button><button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="19" r="1.7"></circle></svg></button></div><nav class="nav-links" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home <span aria-hidden="true">↗</span></a><a href="about.html">About <span aria-hidden="true">↗</span></a><a href="projects.html">Projects <span aria-hidden="true">↗</span></a><a href="research.html">Research <span aria-hidden="true">↗</span></a><a href="roadmap.html" aria-current="page">Roadmap <span aria-hidden="true">↗</span></a><a href="toolkit.html">Toolkit <span aria-hidden="true">↗</span></a><a href="cv.html" aria-label="View curriculum vitae">CV <span aria-hidden="true">↗</span></a><a href="contact.html">Contact <span aria-hidden="true">↗</span></a></nav></div></header><main id="main"><section class="page-hero"><div class="container"><p class="section-kicker">04 / CURRENT DIRECTION</p><h1>A roadmap for<br><em>what comes next.</em></h1><p class="lead">Current priorities, learning preparation and future directions—clearly separated by status.</p></div></section><section class="page-content"><div class="container"><div class="roadmap"><article class="roadmap-card"><span class="micro-label">CURRENT SEMESTER · MAIN DELIVERABLE</span><h3>Complete ORBIT ROS in Webots</h3><ul><li>Complete and test existing simulation workflows.</li><li>Evaluate scenarios and document limitations.</li><li>Collect reproducible measurements for the end-of-semester report.</li><li>Identify research gaps and discuss future directions.</li></ul></article><article class="roadmap-card"><span class="micro-label">PREPARATION · LEARNING ONLY</span><h3>Explore NVIDIA Isaac</h3><p>Build familiarity with simulation concepts and tooling before deciding whether a transition is practical.</p><ul><li><a href="https://developer.nvidia.com/isaac/sim" target="_blank" rel="noopener">NVIDIA Isaac Sim overview ↗</a></li><li><a href="https://docs.isaacsim.omniverse.nvidia.com/6.1.0/introduction/quickstart_isaacsim.html" target="_blank" rel="noopener">Official quick start ↗</a></li><li><a href="https://developer.nvidia.com/isaac/lab" target="_blank" rel="noopener">NVIDIA Isaac Lab ↗</a></li></ul></article><article class="roadmap-card"><span class="micro-label">NEXT SEMESTER · PLANNED</span><h3>Assess a simulation transition</h3><p>Subject to suitable GPU hardware and supervisor guidance, explore porting or extending selected robotics experiments into Isaac Sim and Isaac Lab.</p><p class="roadmap-status">Isaac Sim and Isaac Lab are learning topics only. They have not yet been installed or used for project experiments.</p></article></div></div></section></main><footer><div class="container footer-inner"><span>© 2026 Md Akib Rasel</span><span>ROBOTICS · EMBEDDED AI · IoT</span><a class="back-top" href="index.html">Back to home ↑</a></div></footer><script>const menu=document.getElementById('menu-toggle');const navEl=document.getElementById('primary-nav');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));navEl.classList.toggle('open',open);});</script>
 <script>
 (() => {
@@ -110,22 +104,46 @@
 (() => {
   const root = document.documentElement;
   const button = document.getElementById("theme-toggle");
-  const label = button?.querySelector(".theme-toggle-label");
-  const icon = button?.querySelector(".theme-toggle-icon");
+  if (!button || button.dataset.themeReady === "true") return;
+
+  const label = button.querySelector(".theme-toggle-label");
+  const icon = button.querySelector(".theme-toggle-icon");
   const meta = document.querySelector('meta[name="theme-color"]');
-  const apply = (theme) => {
-    const light = theme === "light";
-    root.dataset.theme = light ? "light" : "dark";
-    if (label) label.textContent = light ? "Dark mode" : "Light mode";
-    if (icon) icon.textContent = light ? "☾" : "☀";
-    if (button) button.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
-    if (meta) meta.setAttribute("content", light ? "#f4f8fc" : "#090e1b");
+  const storageKey = "portfolio-theme";
+
+  const readSavedTheme = () => {
+    try {
+      const saved = localStorage.getItem(storageKey);
+      return saved === "light" || saved === "dark" ? saved : "dark";
+    } catch (_) {
+      return root.dataset.theme === "light" ? "light" : "dark";
+    }
   };
-  apply(root.dataset.theme || "dark");
-  button?.addEventListener("click", () => {
-    const next = root.dataset.theme === "light" ? "dark" : "light";
-    apply(next);
-    try { localStorage.setItem("portfolio-theme", next); } catch (_) {}
+
+  const applyTheme = (theme, persist = false) => {
+    const selected = theme === "light" ? "light" : "dark";
+    const isLight = selected === "light";
+    root.dataset.theme = selected;
+    if (label) label.textContent = isLight ? "Dark mode" : "Light mode";
+    if (icon) icon.textContent = isLight ? "☾" : "☀";
+    button.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+    button.setAttribute("aria-pressed", String(isLight));
+    if (meta) meta.setAttribute("content", isLight ? "#f4f8fc" : "#090e1b");
+    if (persist) {
+      try { localStorage.setItem(storageKey, selected); } catch (_) {}
+    }
+  };
+
+  applyTheme(readSavedTheme());
+  button.dataset.themeReady = "true";
+  button.addEventListener("click", () => {
+    applyTheme(root.dataset.theme === "light" ? "dark" : "light", true);
+  });
+
+  window.addEventListener("storage", (event) => {
+    if (event.key === storageKey && (event.newValue === "light" || event.newValue === "dark")) {
+      applyTheme(event.newValue, false);
+    }
   });
 })();
 </script>
