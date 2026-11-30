@@ -163,7 +163,7 @@
       .focus-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
       .roadmap { grid-template-columns: 1fr 1fr; }
     }
-    @media (max-width: 1000px) {
+    @media (max-width: 1100px) {
       .nav-wrap { flex-wrap: wrap; padding: 12px 0; }
       .menu-toggle { display: inline-flex; }
       .nav-links { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 7px 0 5px; }
@@ -335,7 +335,7 @@
     .contact-links { position:relative; z-index:1; }
     .contact-links a { min-width:112px; border-radius:6px; font-weight:700; }
     footer { color:#718794; }
-    @media(max-width:1000px) { .nav-wrap { min-height:72px; } .hero-grid { gap:34px; } .nav-links { background:rgba(7,13,21,.96); } }
+    @media(max-width:1100px) { .nav-wrap { min-height:72px; } .hero-grid { gap:34px; } .nav-links { background:rgba(7,13,21,.96); } }
     @media(max-width:700px) { .container { width:min(var(--max),calc(100% - 36px)); } .hero { padding:68px 0 56px; } .hero-grid { gap:30px; } h1 { font-size:clamp(49px,12.5vw,72px); } .hero-visual { min-height:330px; } .portrait-frame { width:205px; height:250px; } .visual-orbit { width:295px; } .hero-bottom { margin-top:45px; gap:12px 18px; line-height:1.7; } .section { padding:70px 0; } .section-heading { display:block; } .section-intro { margin-top:16px; } .project-card { padding:24px; } .contact-panel::after { display:none; } }
     @media(max-width:430px) { .brand-mark { width:39px; height:39px; } .brand-name { font-size:11px; } .brand-name small { font-size:8px; } .hero-actions .button { width:100%; } }
 
@@ -472,7 +472,7 @@ html[data-page="contact"] main { animation: page-contact-in .42s cubic-bezier(.2
 }
 
 /* FINAL MOBILE PASS: prevent cramped layouts and improve touch navigation */
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
   .nav-wrap { column-gap: 14px; }
   .brand { max-width: calc(100% - 62px); white-space: normal; }
   .nav-links { padding-inline: 2px; }
@@ -633,7 +633,7 @@ html[data-page="contact"] main { animation: page-contact-in .42s cubic-bezier(.2
   border-color: var(--mint);
   background: rgba(8,123,112,.08);
 }
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
   :root[data-theme="light"] .nav-links {
     background: rgba(247,251,253,.98);
     border-radius: 0 0 12px 12px;
@@ -1091,8 +1091,8 @@ body {
   height: 44px !important;
   min-height: 44px !important;
   max-height: 44px !important;
-  padding: 5px 10px !important;
-  gap: 10px !important;
+  padding: 5px 8px !important;
+  gap: 8px !important;
   justify-content: flex-start !important;
   border-radius: 999px !important;
   white-space: nowrap !important;
@@ -1113,9 +1113,9 @@ body {
 }
 .theme-toggle-label {
   display: inline-block !important;
-  flex: 0 0 74px !important;
-  width: 74px !important;
-  min-width: 74px !important;
+  flex: 0 0 80px !important;
+  width: 80px !important;
+  min-width: 80px !important;
   text-align: left !important;
   white-space: nowrap !important;
 }
