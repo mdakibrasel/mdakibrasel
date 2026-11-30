@@ -1156,10 +1156,8 @@ footer { font-size: 11px; }
 }
 
 body::after {
-  --frame-opacity-low: .68;
-  --frame-opacity-high: .94;
-  --frame-shadow-low: 0 0 12px rgba(91,238,207,.12);
-  --frame-shadow-high: 0 0 24px rgba(91,238,207,.2), 0 0 34px rgba(169,120,245,.14);
+  --frame-shadow-low: 0 0 10px rgba(91,238,207,.08);
+  --frame-shadow-high: 0 0 18px rgba(91,238,207,.14), 0 0 26px rgba(169,120,245,.1);
   content: "";
   position: fixed;
   z-index: 25;
@@ -1172,25 +1170,22 @@ body::after {
   mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   mask-composite: exclude;
   box-shadow: var(--frame-shadow-low);
-  opacity: var(--frame-opacity-low);
+  opacity: .84;
   pointer-events: none;
-  animation: viewport-frame-glow 5s ease-in-out infinite alternate;
+  animation: viewport-frame-glow 8s ease-in-out infinite alternate;
 }
 @keyframes viewport-frame-glow {
   from {
-    opacity: var(--frame-opacity-low);
     box-shadow: var(--frame-shadow-low);
   }
   to {
-    opacity: var(--frame-opacity-high);
     box-shadow: var(--frame-shadow-high);
   }
 }
 :root[data-theme="light"] body::after {
-  --frame-opacity-low: .3;
-  --frame-opacity-high: .5;
-  --frame-shadow-low: 0 0 10px rgba(8,123,112,.08);
-  --frame-shadow-high: 0 0 18px rgba(8,123,112,.14), 0 0 24px rgba(136,101,207,.1);
+  --frame-shadow-low: 0 0 8px rgba(8,123,112,.06);
+  --frame-shadow-high: 0 0 15px rgba(8,123,112,.1), 0 0 22px rgba(136,101,207,.08);
+  opacity: .62;
 }
 @media (prefers-reduced-motion: reduce) {
   body::after { animation: none; }
