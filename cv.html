@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -48,11 +48,18 @@
  .cv-sheet a{color:#243746}
 }
 </style>
+<script>
+(() => {
+  let saved = "dark";
+  try { saved = localStorage.getItem("portfolio-theme") || "dark"; } catch (_) {}
+  document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
+})();
+</script>
 </head>
 <body>
 <header class="site-header"><div class="container nav-wrap">
 <a class="brand" href="index.html" aria-label="Md Akib Rasel home"><span class="brand-mark">AR</span><span class="brand-name">MD AKIB RASEL<small>ROBOTICS · EMBEDDED AI · IoT</small></span></a>
-<button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="19" r="1.7"></circle></svg></button>
+<div class="header-actions"><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme"><span class="theme-toggle-icon" aria-hidden="true">☀</span><span class="theme-toggle-label">Light mode</span></button><button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="1.7"></circle><circle cx="12" cy="12" r="1.7"></circle><circle cx="12" cy="19" r="1.7"></circle></svg></button></div>
 <nav class="nav-links" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="research.html">Research</a><a href="roadmap.html">Roadmap</a><a href="toolkit.html">Toolkit</a><a href="cv.html" aria-current="page" aria-label="View curriculum vitae">CV ↗</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main id="main">
@@ -117,4 +124,27 @@
 </main>
 <footer><div class="container footer-inner"><span>© 2026 Md Akib Rasel</span><span>ROBOTICS · EMBEDDED AI · IoT</span><a class="back-top" href="index.html">Back to home ↑</a></div></footer>
 <script>const menu=document.getElementById('menu-toggle');const navEl=document.getElementById('primary-nav');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));navEl.classList.toggle('open',open);});</script>
+<script>
+(() => {
+  const root = document.documentElement;
+  const button = document.getElementById("theme-toggle");
+  const label = button?.querySelector(".theme-toggle-label");
+  const icon = button?.querySelector(".theme-toggle-icon");
+  const meta = document.querySelector('meta[name="theme-color"]');
+  const apply = (theme) => {
+    const light = theme === "light";
+    root.dataset.theme = light ? "light" : "dark";
+    if (label) label.textContent = light ? "Dark mode" : "Light mode";
+    if (icon) icon.textContent = light ? "☾" : "☀";
+    if (button) button.setAttribute("aria-label", light ? "Switch to dark theme" : "Switch to light theme");
+    if (meta) meta.setAttribute("content", light ? "#f4f8fc" : "#090e1b");
+  };
+  apply(root.dataset.theme || "dark");
+  button?.addEventListener("click", () => {
+    const next = root.dataset.theme === "light" ? "dark" : "light";
+    apply(next);
+    try { localStorage.setItem("portfolio-theme", next); } catch (_) {}
+  });
+})();
+</script>
 </body></html>
