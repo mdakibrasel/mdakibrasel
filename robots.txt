@@ -1,18 +1,24 @@
 User-agent: *
 Allow: /
 
-# Search crawlers: allow discovery in AI-powered search experiences.
+# AI-powered search discovery crawlers.
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: Claude-SearchBot
 Allow: /
 
-# User-initiated retrieval (not an automatic search crawler).
+User-agent: PerplexityBot
+Allow: /
+
+# User-initiated retrieval agents.
 User-agent: Claude-User
 Allow: /
 
-# Training crawlers are kept separate from search discovery.
+User-agent: Perplexity-User
+Allow: /
+
+# Keep foundation-model training crawlers separate from search discovery.
 User-agent: GPTBot
 Disallow: /
 
