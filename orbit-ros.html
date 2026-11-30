@@ -75,7 +75,7 @@
 <p class="about-copy">The work is a simulation-based engineering prototype. It studies tool-mediated control, bounded execution, state feedback, task verification and evidence capture rather than claiming general-purpose autonomy.</p></article>
 
 <article class="panel"><p class="section-kicker">02 / SYSTEM ARCHITECTURE</p><h2>One guarded path from tool request to simulated motion</h2>
-<p class="about-copy">An MCP client communicates with the ORBIT server over stdio using JSON-RPC. The server exposes typed tools and routes robot calls through a single session. The Webots R2025a NAO is controlled through an external Supervisor controller on the local controller connection.</p>
+<p class="about-copy">An MCP client communicates with the ORBIT server over stdio using JSON-RPC. The server exposes typed tools and routes robot calls through a single session. The NAO in the Webots R2025a simulation is controlled through an external Supervisor controller via a local controller connection.</p>
 <div class="focus-grid">
 <article class="focus-card"><h3>AI client and MCP</h3><p>VS Code Agent and local text or voice clients request actions through MCP tools. Provider-backed planning is optional; Webots-only MCP control does not require a model API key.</p></article>
 <article class="focus-card"><h3>Session and tool registry</h3><p>The session checks call budgets, tool names, typed arguments and action preconditions before forwarding a robot command.</p></article>
@@ -98,9 +98,9 @@
 <article class="panel"><p class="section-kicker">05 / EXPERIMENTAL EVIDENCE</p><h2>What has been tested so far</h2>
 <p class="about-copy">The repository records dated live Webots trials, software tests, experiment manifests, pose read-backs, screenshots and task certificates. The figures below are specific to the recorded configurations and dates, not universal performance claims.</p>
 <div class="focus-grid">
-<article class="focus-card"><h3>Kitchen navigation</h3><p>One dated three-trial live benchmark recorded 3/3 successful kitchen arrivals, with a mean final goal distance of 0.235 m and mean 66 motions. This is a small scenario-specific sample.</p></article>
-<article class="focus-card"><h3>No-go-zone checks</h3><p>A recorded three-attempt repetition blocked all three attempts and recorded zero zone entries. This does not prove every unsafe trajectory is prevented.</p></article>
-<article class="focus-card"><h3>Stop-latch checks</h3><p>Three recorded attempts after stop were rejected, with pose unchanged in all three trials.</p></article>
+<article class="focus-card"><h3>Kitchen navigation</h3><p>A dated three-trial live benchmark recorded 3/3 successful kitchen arrivals, a mean final goal distance of 0.235 m, and a mean of 66 motions. This is a small, scenario-specific sample.</p></article>
+<article class="focus-card"><h3>No-go-zone checks</h3><p>In a recorded three-attempt test, all three attempts were blocked, and the robot entered none of the no-go zones. This does not prove that every unsafe trajectory will be prevented.</p></article>
+<article class="focus-card"><h3>Stop-latch checks</h3><p>After the stop latch was engaged, all three recorded attempts were rejected, and the robot pose remained unchanged.</p></article>
 <article class="focus-card"><h3>Software tests</h3><p>The project README records 725 passed tests and 21 passed subtests on 2026-11-28. This is software test evidence, not a live-robot or physical-robot validation result.</p></article>
 </div>
 <p class="status-note">The benchmark report also records mixed and failed outcomes, single-pair comparisons without statistical significance, and a synchronous-tool timeout limitation. Results should be read with their original qualifications.</p>
