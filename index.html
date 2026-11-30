@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -592,6 +592,199 @@
       *, *::before, *::after { transition-duration: .01ms !important; }
     }
 
+    :root {
+      color-scheme: dark;
+      --grid-line: rgb(94 231 223 / 3%);
+      --blue-glow: rgb(36 116 150 / 20%);
+      --violet-glow: rgb(54 73 145 / 12%);
+      --header-bg: rgb(5 9 18 / 82%);
+      --headline-start: #f2fbff;
+      --headline-mid: #9be9e7;
+      --headline-end: #8ea9ff;
+      --tagline-color: #b6c9d9;
+      --lede-color: #a8bac8;
+      --link-hover: #b6f4fb;
+      --card-start: rgb(12 26 42 / 96%);
+      --card-end: rgb(7 15 27 / 96%);
+      --card-border: #1d3547;
+      --project-start: rgb(14 40 52 / 94%);
+      --project-end: rgb(8 17 31 / 98%);
+      --project-border: #326071;
+      --tag-border: #294457;
+      --tag-bg: rgb(10 24 37 / 90%);
+      --tag-text: #c5d9e3;
+      --button-bg: linear-gradient(145deg, #0c1a29, #0a1220);
+      --button-border: #31536a;
+      --primary-button-bg: linear-gradient(110deg, #123c46, #172d50);
+      --primary-button-text: #effaff;
+      --theme-toggle-bg: rgb(43 212 126 / 8%);
+      --theme-toggle-hover-bg: rgb(43 212 126 / 16%);
+      --wordmark-glow: rgb(94 231 223 / 24%);
+      --name-hover: #9af4d3;
+    }
+
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --page: #f4f8fc;
+      --panel: #ffffff;
+      --panel-raised: #edf5fa;
+      --line: #c7d9e5;
+      --text: #172f40;
+      --muted: #4b6172;
+      --cyan: #087e86;
+      --blue: #2768bc;
+      --violet: #7159b8;
+      --grid-line: rgb(18 89 108 / 5%);
+      --blue-glow: rgb(37 115 148 / 9%);
+      --violet-glow: rgb(54 73 145 / 6%);
+      --header-bg: rgb(244 248 252 / 92%);
+      --headline-start: #183247;
+      --headline-mid: #087b82;
+      --headline-end: #6858b1;
+      --tagline-color: #385367;
+      --lede-color: #4b6172;
+      --link-hover: #005e66;
+      --card-start: #ffffff;
+      --card-end: #f3f8fb;
+      --card-border: #d1e0e8;
+      --project-start: #eff8f8;
+      --project-end: #f8fbff;
+      --project-border: #a8c9d0;
+      --tag-border: #c9dce3;
+      --tag-bg: #edf5f7;
+      --tag-text: #315064;
+      --button-bg: linear-gradient(145deg, #ffffff, #f0f6fa);
+      --button-border: #b5c8d3;
+      --primary-button-bg: linear-gradient(110deg, #11855f, #096b69);
+      --primary-button-text: #ffffff;
+      --theme-toggle-bg: #e9f8ef;
+      --theme-toggle-hover-bg: #d5f3df;
+      --wordmark-glow: rgb(0 110 112 / 20%);
+      --name-hover: #007f78;
+    }
+
+    body {
+      background-color: var(--page);
+      background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px),
+        radial-gradient(ellipse at 78% 0%, var(--blue-glow), transparent 34rem),
+        radial-gradient(ellipse at 8% 42%, var(--violet-glow), transparent 30rem);
+    }
+
+    a:hover { color: var(--link-hover); }
+
+    .site-header { background: var(--header-bg); }
+
+    .site-nav { align-items: center; }
+
+    .wordmark {
+      display: inline-block;
+      transition: color .25s ease, letter-spacing .25s ease, text-shadow .25s ease, transform .25s ease;
+    }
+
+    .wordmark span {
+      transition: color .25s ease, text-shadow .25s ease;
+    }
+
+    .wordmark:hover,
+    .wordmark:focus-visible {
+      transform: translateY(-1px);
+      letter-spacing: .11em;
+      text-shadow: 0 0 16px var(--wordmark-glow);
+    }
+
+    .wordmark:hover span,
+    .wordmark:focus-visible span {
+      color: var(--name-hover);
+    }
+
+    h1 {
+      background-image: linear-gradient(100deg, var(--headline-start) 8%, var(--headline-mid) 58%, var(--headline-end) 100%);
+    }
+
+    .tagline { color: var(--tagline-color); }
+
+    .lede,
+    .section-intro { color: var(--lede-color); }
+
+    .button {
+      border-color: var(--button-border);
+      background: var(--button-bg);
+    }
+
+    .button.primary {
+      border-color: var(--cyan);
+      background: var(--primary-button-bg);
+      color: var(--primary-button-text);
+    }
+
+    .button:focus-visible,
+    .theme-toggle:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 4px;
+    }
+
+    .green-pulse {
+      border-color: #45df8c !important;
+      background: linear-gradient(120deg, #0d754a, #0a603e) !important;
+      color: #ffffff !important;
+      animation: green-button-pulse 2.4s ease-in-out infinite;
+    }
+
+    .green-pulse:hover {
+      border-color: #72f2ad !important;
+      background: linear-gradient(120deg, #0b8152, #096b44) !important;
+      color: #ffffff !important;
+    }
+
+    @keyframes green-button-pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgb(34 197 94 / 18%); }
+      50% { box-shadow: 0 0 15px 3px rgb(34 197 94 / 34%); }
+    }
+
+    .theme-toggle {
+      min-height: 36px;
+      padding: .35rem .7rem;
+      border: 1px solid rgb(43 212 126 / 55%);
+      border-radius: 6px;
+      background: var(--theme-toggle-bg);
+      color: var(--text);
+      font: inherit;
+      font-size: .85rem;
+      cursor: pointer;
+      transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .theme-toggle:hover {
+      transform: translateY(-1px);
+      border-color: #2bd47e;
+      background: var(--theme-toggle-hover-bg);
+    }
+
+    .portrait { box-shadow: 0 0 0 6px rgb(94 231 223 / 6%), 0 18px 55px rgb(0 0 0 / 22%); }
+
+    .card,
+    .contact-item {
+      border-color: var(--card-border);
+      background: linear-gradient(145deg, var(--card-start), var(--card-end));
+    }
+
+    .project-card {
+      border-color: var(--project-border);
+      background: linear-gradient(110deg, var(--project-start), var(--project-end) 58%);
+    }
+
+    .tag-list li {
+      border-color: var(--tag-border);
+      background: var(--tag-bg);
+      color: var(--tag-text);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .green-pulse { animation: none; }
+    }
+
   </style>
 </head>
 <body>
@@ -607,6 +800,9 @@
         <a href="#smart-city">IoT Project · SmartPark</a>
         <a href="#roadmap">Roadmap</a>
         <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <span class="theme-toggle-label">Light mode</span>
+        </button>
       </nav>
     </header>
 
@@ -627,7 +823,7 @@
               <span><strong>2nd specialization</strong> <a href="https://www.tmit.bme.hu/specializaciok?language=en">TMIT — Department of Telecommunications and Artificial Intelligence</a></span>
             </div>
             <div class="actions">
-              <a class="button primary" href="https://github.com/mdakibrasel/ORBIT_ROS">Explore ORBIT ROS</a>
+              <a class="button primary green-pulse" href="https://github.com/mdakibrasel/ORBIT_ROS">Explore ORBIT ROS</a>
               <a class="button" href="https://www.linkedin.com/in/mdakibrasel/" rel="me">Connect on LinkedIn</a>
             </div>
           </div>
@@ -841,5 +1037,17 @@
       <p>Md Akib Rasel · MSc Electrical Engineering student at BME · Budapest, Hungary</p>
     </footer>
   </div>
+  <script>
+    const themeToggle = document.getElementById("theme-toggle");
+    const themeToggleLabel = themeToggle.querySelector(".theme-toggle-label");
+
+    themeToggle.addEventListener("click", () => {
+      const nextTheme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+      document.documentElement.dataset.theme = nextTheme;
+      const nextLabel = nextTheme === "light" ? "Dark" : "Light";
+      themeToggleLabel.textContent = `${nextLabel} mode`;
+      themeToggle.setAttribute("aria-label", `Switch to ${nextLabel.toLowerCase()} theme`);
+    });
+  </script>
 </body>
 </html>
