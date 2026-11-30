@@ -450,3 +450,43 @@ main .page-hero p, main .hero-copy {
   .hero h1 { font-size: 39px; }
   .page-hero h1 { font-size: 33px; }
 }
+
+/* FINAL MOBILE PASS: prevent cramped layouts and improve touch navigation */
+@media (max-width: 1000px) {
+  .nav-wrap { column-gap: 14px; }
+  .brand { max-width: calc(100% - 62px); white-space: normal; }
+  .nav-links { padding-inline: 2px; }
+  .nav-links a { min-height: 42px; display: flex; align-items: center; }
+}
+@media (max-width: 700px) {
+  .container { width: min(var(--max), calc(100% - 32px)); }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero h1, .page-hero h1 { max-width: 100%; overflow-wrap: normal; }
+  .hero-copy, .page-hero .lead, .section-intro { max-width: 100%; }
+  .hero-meta { gap: 7px; }
+  .meta-chip { font-size: 11px; }
+  .hero-actions { display: grid; grid-template-columns: minmax(0,1fr); }
+  .hero-actions .button { width: 100%; }
+  .hero-visual { min-height: 270px; }
+  .hero-bottom { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .hero-bottom span + span::before { content: none; }
+  .section { padding-block: 58px; }
+  .section-heading { margin-bottom: 24px; }
+  .about-grid, .project-grid, .toolkit, .roadmap, .focus-grid { grid-template-columns: minmax(0,1fr); }
+  .project-card, .panel, .contact-panel { padding: 22px; }
+  .project-topline { align-items: flex-start; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+  .project-links { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .project-links .button { width: 100%; }
+  .contact-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); width: 100%; }
+  .contact-links a { min-width: 0; }
+  .footer-inner { gap: 10px; }
+}
+@media (max-width: 380px) {
+  .container { width: calc(100% - 28px); }
+  .brand-name { font-size: 10px; }
+  .brand-name small { font-size: 7px; }
+  .hero h1 { font-size: 38px; }
+  .page-hero h1 { font-size: 32px; }
+  .panel, .project-card, .contact-panel { padding: 18px; }
+  .contact-links { grid-template-columns: minmax(0,1fr); }
+}
